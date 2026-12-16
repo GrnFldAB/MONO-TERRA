@@ -1,0 +1,2773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0F0F0E">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; script-src 'self'; font-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; media-src 'self'; base-uri 'self'; form-action 'self'">
+  <title>MONO•TERRA™ | Single-Origin Merino House</title>
+  <meta name="description" content="MONO•TERRA™ is a single-origin merino house: yarns and cloth for brands shaping the space between fashion and performance, each batch documented to Tier 4. First material: Superfine Merino-Walk.">
+  <meta name="copyright" content="© 2026 MONOTERRA AB. Organisationsnummer: 559572-5259. All rights reserved.">
+  <link href="assets/fonts/fonts.css" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/images/hero-landing.avif" type="image/avif">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+
+  <!-- Canonical & Hreflang. Add fr/it/sv alternates only once those pages are live (unpublished alternates are reported as 404s). -->
+  <link rel="canonical" href="https://monoterra.eu/">
+  <link rel="alternate" hreflang="en" href="https://monoterra.eu/">
+  <link rel="alternate" hreflang="x-default" href="https://monoterra.eu/">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="MONO•TERRA™ | Single-Origin Merino House">
+  <meta property="og:description" content="MONO•TERRA™ is a single-origin merino house: yarns and cloth for brands shaping the space between fashion and performance, each batch documented to Tier 4. First material: Superfine Merino-Walk.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://monoterra.eu/">
+  <meta property="og:image" content="https://monoterra.eu/assets/images/og-image.jpg">
+  <meta property="og:image:alt" content="MONO•TERRA™ topographic contour texture">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="MONO•TERRA™">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MONO•TERRA™ | Single-Origin Merino House">
+  <meta name="twitter:description" content="MONO•TERRA™ is a single-origin merino house: yarns and cloth for brands shaping the space between fashion and performance, each batch documented to Tier 4. First material: Superfine Merino-Walk.">
+  <meta name="twitter:image" content="https://monoterra.eu/assets/images/og-image.jpg">
+
+  <!-- JSON-LD Organization Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "MONOTERRA AB",
+    "alternateName": "MONO•TERRA™",
+    "url": "https://monoterra.eu/",
+    "description": "Single-origin merino house: yarns and cloth for brands shaping the space between fashion and performance, each batch documented to Tier 4. First material: Superfine Merino-Walk.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressRegion": "Stockholm County",
+      "addressCountry": "SE"
+    },
+    "brand": {
+      "@type": "Brand",
+      "name": "MONO•TERRA™"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --sepia-black: #0F0F0E;
+      /* Accent: indigo ink (textile dye heritage, lab precision). Was terracotta #8D4E2F. */
+      --accent: #2F4A6D;          /* 8.7:1 on warm-off-white */
+      --accent-hover: #3D5F8A;
+      --accent-rgb: 47, 74, 109;
+      --accent-light: #9DB2CC;    /* for accent text on dark backgrounds, 8.8:1 on sepia-black */
+      --warm-accent: #D4C9B9;
+      --warm-off-white: #FAFAF8;
+      --charcoal: #1A1A1A;
+      --mid-grey: #6B6B6B;
+      /* Contrast-safe variants for small text on dark backgrounds */
+      --text-secondary-dark: rgba(212, 201, 185, 0.75);
+      --text-tertiary-dark: rgba(212, 201, 185, 0.65);
+      --text-label-dark: rgba(212, 201, 185, 0.6); /* 4.81:1 on sepia-black, for uppercase labels */
+      /* Font stacks with robust fallbacks */
+      --font-sans: 'IBM Plex Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      --font-mono: 'IBM Plex Mono', 'SF Mono', 'Fira Code', 'Consolas', monospace;
+      --font-body: 'Satoshi', 'IBM Plex Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* ── FOCUS STATES ── */
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      box-shadow: 0 0 0 5px var(--accent-light); /* keeps focus visible on dark sections */
+    }
+    :focus:not(:focus-visible) {
+      outline: none;
+    }
+
+    /* ── SKIP TO CONTENT ── */
+    .skip-link {
+      position: absolute;
+      top: -100%;
+      left: 16px;
+      z-index: 100;
+      background: var(--accent);
+      color: var(--warm-off-white);
+      padding: 12px 24px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: top 0.2s;
+    }
+    .skip-link:focus {
+      top: 16px;
+    }
+
+    body {
+      background: var(--sepia-black);
+      color: var(--warm-off-white);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+
+    /* ── PRINT STYLESHEET ── */
+    @media print {
+      body { background: #fff; color: #000; }
+      .global-nav, .scroll-indicator, #transition-band, .noise-overlay, .hamburger-btn { display: none; }
+      .feature-card-panel { max-height: none !important; opacity: 1 !important; }
+      .feature-card-icon { display: none; }
+      .reveal, .reveal .reveal-child, .terminal-line { opacity: 1; transform: none; }
+      section { padding: 40px 0; break-inside: avoid; }
+      .hero-image-overlay { background: rgba(0,0,0,0.15); }
+      .cta-btn { border: 2px solid #000; background: none; color: #000; }
+      a[href]::after { content: " (" attr(href) ")"; font-size: 10px; color: #666; }
+    }
+
+    /* ── ORCHESTRATED PAGE LOAD ── */
+    @keyframes heroFadeUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes heroSlideIn {
+      from { opacity: 0; transform: translateX(-30px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes terminalSlideIn {
+      from { opacity: 0; transform: translateX(30px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes labelFade {
+      from { opacity: 0; letter-spacing: 0.4em; }
+      to { opacity: 1; letter-spacing: 0.15em; }
+    }
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* ── REDUCED MOTION ── */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      html { scroll-behavior: auto; }
+      .reveal, .reveal .reveal-child { opacity: 1; transform: none; }
+      .terminal-line { opacity: 1; }
+      .feature-card-panel { transition: none; }
+      .feature-card-icon { transition: none; }
+    }
+
+    /* ── REVEAL ANIMATIONS ── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 800ms cubic-bezier(0.19, 1, 0.22, 1), transform 800ms cubic-bezier(0.19, 1, 0.22, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .reveal .reveal-child {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 800ms cubic-bezier(0.19, 1, 0.22, 1), transform 800ms cubic-bezier(0.19, 1, 0.22, 1);
+    }
+    .reveal.visible .reveal-child { opacity: 1; transform: translateY(0); }
+    .reveal.visible .reveal-child:nth-child(1) { transition-delay: 0ms; }
+    .reveal.visible .reveal-child:nth-child(2) { transition-delay: 100ms; }
+    .reveal.visible .reveal-child:nth-child(3) { transition-delay: 200ms; }
+    .reveal.visible .reveal-child:nth-child(4) { transition-delay: 300ms; }
+    .reveal.visible .reveal-child:nth-child(5) { transition-delay: 400ms; }
+    .reveal.visible .reveal-child:nth-child(6) { transition-delay: 500ms; }
+
+    /* ── GLOBAL TEXTURE: grain overlay reusable via pseudo-element ── */
+    .grain-texture::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 2;
+      opacity: 0.04;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+    }
+
+    /* ── GEOMETRIC ACCENT LINE ── */
+    .geo-rule {
+      width: 80px;
+      height: 1px;
+      background: var(--accent);
+      opacity: 0.5;
+      margin-bottom: 32px;
+    }
+    .geo-rule--wide {
+      width: 120px;
+    }
+    .material-rule {
+      width: 80px;
+      height: 1px;
+      background: var(--accent);
+      opacity: 0.5;
+      margin-bottom: 32px;
+    }
+
+    /* ── DIAGONAL ACCENT STRIPE (decorative) ── */
+    .diagonal-stripe {
+      position: absolute;
+      width: 1px;
+      height: 200%;
+      background: linear-gradient(to bottom, transparent, rgba(var(--accent-rgb), 0.15), transparent);
+      transform: rotate(-25deg);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    /* ── SCROLL INDICATOR ── */
+    @keyframes scrollBounce {
+      0%, 100% { transform: translateX(-50%) translateY(0px); }
+      50% { transform: translateX(-50%) translateY(6px); }
+    }
+    .scroll-indicator {
+      position: absolute;
+      bottom: 40px;
+      left: 50%;
+      transform: translateX(-50%);
+      color: var(--text-label-dark);
+      font-size: 14px;
+      animation: scrollBounce 2s ease-in-out infinite;
+      z-index: 3;
+      -webkit-user-select: none;
+      user-select: none;
+    }
+
+    /* ══════════════════════════════════
+       GLOBAL NAVIGATION (HEADER)
+    ══════════════════════════════════ */
+    .global-nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 50;
+      padding: 24px 64px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      mix-blend-mode: difference;
+      color: #FAFAF8;
+    }
+
+    .nav-logo img {
+      height: 32px;
+      width: auto;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+
+    .nav-link {
+      color: inherit;
+      text-decoration: none;
+      font-weight: 700;
+      transition: opacity 0.2s;
+    }
+
+    .nav-link:hover {
+      opacity: 0.6;
+    }
+
+    .nav-btn {
+      background: #FAFAF8;
+      color: #0F0F0E;
+      padding: 10px 24px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .nav-btn:hover {
+      background: var(--accent);
+      color: var(--warm-off-white);
+    }
+
+    .nav-lang {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-left: 8px;
+      padding-left: 20px;
+      border-left: 1px solid rgba(250, 250, 248, 0.15);
+    }
+    .nav-lang-item {
+      color: inherit;
+      cursor: default;
+    }
+    .nav-lang-active {
+      opacity: 1;
+      font-weight: 700;
+    }
+    .nav-lang-soon {
+      opacity: 0.35;
+    }
+
+    /* ── HAMBURGER BUTTON (mobile) ── */
+    .hamburger-btn {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 8px;
+      z-index: 60;
+      color: inherit;
+    }
+    .hamburger-btn span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: currentColor;
+      margin: 5px 0;
+      transition: transform 0.3s, opacity 0.3s;
+    }
+    .hamburger-btn[aria-expanded="true"] span:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+    .hamburger-btn[aria-expanded="true"] span:nth-child(2) {
+      opacity: 0;
+    }
+    .hamburger-btn[aria-expanded="true"] span:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+
+    /* ── MOBILE DRAWER ── */
+    .mobile-drawer {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 49; /* below .global-nav (50) so the close button stays tappable */
+      background: var(--sepia-black);
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s;
+    }
+    .mobile-drawer.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .mobile-drawer a {
+      color: var(--warm-off-white);
+      text-decoration: none;
+      padding: 12px 24px;
+      transition: color 0.2s;
+    }
+    .mobile-drawer a:hover {
+      color: var(--accent-light);
+    }
+    .mobile-drawer .nav-btn {
+      margin-top: 16px;
+      background: var(--accent);
+      color: var(--warm-off-white);
+      padding: 16px 40px;
+    }
+    .mobile-drawer .nav-btn:hover {
+      background: var(--accent-hover);
+    }
+
+    /* ══════════════════════════════════
+       SECTION 1 — HERO
+    ══════════════════════════════════ */
+    #hero {
+      position: relative;
+      min-height: 100vh;
+      background: var(--sepia-black);
+      padding: 64px 64px 64px 80px; /* asymmetric left indent */
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      justify-content: flex-end;
+    }
+
+    .hero-image-wrapper {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .hero-image-wrapper picture {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    .hero-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-image-overlay {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(160deg, rgba(15, 15, 14, 0.75) 0%, rgba(15, 15, 14, 0.3) 40%, rgba(15, 15, 14, 0.6) 100%),
+        linear-gradient(to top, rgba(15, 15, 14, 0.9) 0%, transparent 45%);
+      z-index: 1;
+    }
+
+    .hero-bottom {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-top: 24px;
+      position: relative;
+      z-index: 3;
+      gap: 64px;
+    }
+
+    .hero-left {
+      flex: 1;
+      max-width: 680px;
+      animation: heroSlideIn 1s cubic-bezier(0.19, 1, 0.22, 1) 0.4s both;
+    }
+
+    .hero-headline {
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: clamp(40px, 5.5vw, 56px);
+      color: var(--warm-off-white);
+      letter-spacing: 0.02em;
+      line-height: 1.15;
+      text-transform: uppercase;
+      text-shadow: 0 1px 4px rgba(0,0,0,0.5);
+    }
+
+    .highlight-tag {
+      background: var(--warm-off-white);
+      color: var(--sepia-black);
+      padding: 2px 12px;
+      display: inline-block;
+      border-radius: 2px;
+    }
+
+    .hero-descriptor {
+      font-family: var(--font-body);
+      font-weight: 400;
+      font-size: 17px;
+      color: var(--warm-accent);
+      margin-top: 28px;
+      line-height: 1.65;
+      max-width: 520px;
+      animation: heroFadeUp 1s cubic-bezier(0.19, 1, 0.22, 1) 0.7s both;
+      text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+    }
+
+    .hero-subline {
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: 20px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--warm-off-white);
+      margin-top: 40px;
+      line-height: 1.5;
+      padding: 18px 0;
+      border-top: 1px solid rgba(212, 201, 185, 0.3);
+      border-bottom: 1px solid rgba(212, 201, 185, 0.3);
+      animation: heroFadeUp 1s cubic-bezier(0.19, 1, 0.22, 1) 0.9s both;
+      text-shadow: 0 1px 3px rgba(0,0,0,0.4);
+    }
+
+    .hero-terminal {
+      flex-shrink: 0;
+      padding-top: 8px;
+      animation: terminalSlideIn 1s cubic-bezier(0.19, 1, 0.22, 1) 0.6s both;
+    }
+
+    .terminal-line {
+      font-family: var(--font-mono);
+      line-height: 2.2;
+      opacity: 0;
+      transition: opacity 300ms ease-out;
+      white-space: nowrap;
+    }
+    .terminal-line.appeared { opacity: 1; }
+    
+    .terminal-label { color: var(--warm-accent); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; }
+    .terminal-sep { color: rgba(212, 201, 185, 0.7); font-size: 12px; margin: 0 6px; }
+    .terminal-value { color: var(--warm-off-white); font-size: 13px; }
+
+    /* ══════════════════════════════════
+       SECTION 2 — THE PROBLEM
+    ══════════════════════════════════ */
+    #problem {
+      background: var(--sepia-black);
+      padding: 140px 64px 140px 80px;
+      position: relative;
+      z-index: 3;
+    }
+
+    .problem-headline {
+      font-family: var(--font-sans);
+      font-weight: 400;
+      font-size: clamp(32px, 3.6vw, 47px);
+      text-transform: none;
+      letter-spacing: 0.01em;
+      color: var(--warm-off-white);
+      margin-bottom: 72px;
+      line-height: 1.15;
+      max-width: 70%;
+    }
+
+    .problem-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      align-items: start;
+      position: relative;
+    }
+
+    .problem-body {
+      font-family: var(--font-body);
+      font-weight: 400;
+      font-size: 18px;
+      line-height: 1.8;
+      color: var(--warm-accent);
+      padding-right: 80px;
+      padding-top: 40px;
+    }
+
+    .data-cards {
+      display: flex;
+      flex-direction: column;
+      padding-left: 0;
+      margin-left: 0;
+      position: relative;
+    }
+
+    .data-card {
+      padding: 32px 0;
+      border-top: 1px solid rgba(250, 250, 248, 0.08);
+    }
+    .data-card:last-child { border-bottom: 1px solid rgba(250, 250, 248, 0.08); }
+    .data-card-label {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-label-dark);
+      display: block;
+      margin-bottom: 10px;
+    }
+    .data-card-statement {
+      font-family: var(--font-body);
+      font-weight: 400;
+      font-size: 15px;
+      color: var(--text-secondary-dark);
+      line-height: 1.65;
+    }
+
+    /* ══════════════════════════════════
+       SECTION 3 — CIRCULARITY IMPACT
+    ══════════════════════════════════ */
+    /* Same ground as the Merino-Walk intro and material sections, so it reads as part of Merino-Walk */
+    #circularity {
+      background: var(--sepia-black);
+      padding: 40px 64px 140px 80px;
+      text-align: left;
+      position: relative;
+      overflow: hidden;
+    }
+    #circularity .mw-intro-label { margin-bottom: 32px; }
+
+    .circularity-line1 {
+      font-family: var(--font-sans);
+      font-weight: 600;
+      font-size: clamp(36px, 4.5vw, 52px);
+      color: var(--warm-off-white);
+      letter-spacing: 0.01em;
+      line-height: 1.1;
+      text-transform: none;
+      display: block;
+      position: relative;
+      text-shadow: 0 0 0px rgba(250, 250, 248, 0);
+      transition: text-shadow 0.3s;
+    }
+    .circularity-line1.halo {
+      text-shadow: 0 0 40px rgba(250, 250, 248, 0.15), 0 0 80px rgba(250, 250, 248, 0.05);
+    }
+    .circularity-line2 {
+      font-family: var(--font-sans);
+      font-weight: 300;
+      font-size: clamp(28px, 3.5vw, 42px);
+      color: var(--warm-accent);
+      letter-spacing: 0.01em;
+      line-height: 1.15;
+      text-transform: none;
+      display: block;
+      margin-top: 8px;
+      white-space: nowrap;
+    }
+    .circularity-line2 .disassemble-letter {
+      display: inline-block;
+      transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94), opacity 0.5s ease;
+    }
+    .circularity-rule {
+      width: 64px;
+      height: 2px;
+      background: var(--warm-off-white);
+      margin: 48px 0;
+      opacity: 0.2;
+    }
+    .circularity-body {
+      font-family: var(--font-body);
+      font-weight: 400;
+      font-size: 20px;
+      color: var(--warm-accent);
+      max-width: 640px;
+      margin: 0;
+      line-height: 1.7;
+    }
+
+    /* ══════════════════════════════════
+       SECTION 4 — THE MATERIAL: MERINO-WALK
+    ══════════════════════════════════ */
+    #material {
+      background: var(--sepia-black);
+      padding: 60px 64px 120px 80px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .material-bg-text {
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: clamp(120px, 18vw, 240px);
+      color: var(--warm-off-white);
+      opacity: 0.03;
+      position: absolute;
+      right: -40px;
+      top: 30%;
+      transform: translateY(-50%);
+      -webkit-user-select: none;
+      user-select: none;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .material-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .material-headline {
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: 38px;
+      color: var(--warm-off-white);
+      letter-spacing: 0.02em;
+      max-width: 720px;
+      margin-bottom: 80px;
+      line-height: 1.2;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 48px 40px;
+    }
+
+    .feature-block-label {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--warm-off-white);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      display: block;
+      font-weight: 500;
+    }
+
+    .feature-block-body {
+      font-family: var(--font-body);
+      font-weight: 400;
+      font-size: 16px;
+      color: rgba(212, 201, 185, 0.85);
+      line-height: 1.7;
+    }
+    .espr-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-mono);
+      font-size: 9px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--warm-off-white);
+      background: rgba(212, 201, 185, 0.12);
+      border: 1px solid rgba(212, 201, 185, 0.18);
+      border-radius: 3px;
+      padding: 3px 8px;
+      margin-top: 10px;
+    }
+    .espr-tag::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #27C93F;
+      flex-shrink: 0;
+    }
+
+    /* ── ACCORDION CARDS ── */
+    .feature-card {
+      border-bottom: 1px solid rgba(212, 201, 185, 0.12);
+    }
+    .feature-card-trigger {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      grid-template-rows: auto auto;
+      align-items: center;
+      gap: 4px 12px;
+      width: 100%;
+      padding: 16px 0;
+      background: none;
+      border: none;
+      cursor: pointer;
+      text-align: left;
+      color: inherit;
+      font: inherit;
+    }
+    .feature-card-trigger .feature-block-label {
+      grid-column: 1;
+      grid-row: 1;
+      margin-bottom: 0;
+    }
+    .feature-card-trigger .espr-tag {
+      grid-column: 1;
+      grid-row: 2;
+      margin-top: 0;
+      pointer-events: none;
+      justify-self: start;
+    }
+    .feature-card-icon {
+      grid-column: 2;
+      grid-row: 1 / -1;
+      align-self: center;
+      flex-shrink: 0;
+      color: var(--warm-off-white);
+      opacity: 0.5;
+      transition: transform 300ms cubic-bezier(0.19, 1, 0.22, 1);
+    }
+    .feature-card-trigger[aria-expanded="true"] .feature-card-icon {
+      transform: rotate(45deg);
+    }
+    .feature-card-panel {
+      display: block;
+      overflow: hidden;
+      max-height: 0;
+      opacity: 0;
+      transition: max-height 400ms cubic-bezier(0.19, 1, 0.22, 1),
+                  opacity 300ms ease;
+    }
+    .feature-card-panel.is-open {
+      max-height: 300px;
+      opacity: 1;
+    }
+    .feature-card-panel .feature-block-body {
+      padding: 0 0 20px 0;
+    }
+
+
+    /* ══════════════════════════════════
+       SECTION 5 — PHILOSOPHY BRIDGE
+    ══════════════════════════════════ */
+    .philosophy-section {
+      text-align: center;
+      padding: 180px 64px; /* generous negative space */
+      background: 
+        radial-gradient(ellipse at 50% 50%, rgba(var(--accent-rgb), 0.08) 0%, transparent 50%),
+        var(--sepia-black);
+      position: relative;
+    }
+    
+    .philosophy-sub {
+      font-family: var(--font-sans);
+      font-size: clamp(24px, 3vw, 32px);
+      color: var(--warm-accent);
+      font-weight: 300;
+      margin-bottom: 8px;
+    }
+    
+    .philosophy-main {
+      font-family: var(--font-sans);
+      font-size: clamp(40px, 6vw, 72px);
+      color: var(--warm-off-white);
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 2.5s ease 0.5s, transform 2.5s ease 0.5s, text-shadow 0.6s ease;
+    }
+    .philosophy-main.phil-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ── ORIENTATION DEVICE ── */
+    .orientation-device {
+      display: flex;
+      width: 100%;
+    }
+
+    .orientation-panel {
+      flex: 1;
+      padding: 64px 80px;
+      display: grid;
+      grid-template-rows: auto auto auto;
+      align-content: start;
+    }
+
+    .orientation-panel--dark {
+      background: var(--sepia-black);
+      border-right: 1px solid rgba(var(--accent-rgb), 0.2); /* accent at 20% */
+    }
+
+    .orientation-panel--light {
+      background: var(--warm-off-white);
+    }
+
+    .orientation-label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+    }
+
+    .orientation-panel--dark .orientation-label {
+      color: var(--warm-accent);
+    }
+
+    .orientation-panel--light .orientation-label {
+      color: var(--charcoal);
+    }
+
+    .orientation-body {
+      font-family: var(--font-body);
+      font-size: 17px;
+      font-weight: 400;
+      line-height: 1.55;
+      margin-top: 24px;
+      max-width: 480px;
+    }
+
+    .orientation-panel--dark .orientation-body {
+      color: var(--warm-accent);
+    }
+
+    .orientation-panel--light .orientation-body {
+      color: var(--charcoal);
+    }
+
+    .orientation-cue {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      text-decoration: none;
+      margin-top: auto;
+      padding-top: 32px;
+      align-self: start;
+    }
+
+    .orientation-panel--dark .orientation-cue {
+      color: var(--warm-accent);
+    }
+
+    .orientation-panel--light .orientation-cue {
+      color: var(--accent);
+    }
+
+    /* ══════════════════════════════════
+       SECTION 6 — TRANSITION BAND
+    ══════════════════════════════════ */
+    /* ── TRANSITION PIVOT ── */
+    #transition-band {
+      background: linear-gradient(to bottom, var(--sepia-black) 0%, var(--sepia-black) 20%, var(--warm-off-white) 100%);
+      padding: 48px 0 80px;
+      text-align: center;
+      overflow: visible;
+    }
+
+    .transition-pivot {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .transition-line {
+      font-family: var(--font-sans);
+      font-weight: 600;
+      font-size: 28px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .transition-line--outgoing {
+      color: var(--warm-accent);
+      opacity: 0.6;
+      transition: transform 0.05s linear;
+      will-change: transform, opacity;
+    }
+
+    .transition-line--incoming {
+      color: var(--charcoal);
+      opacity: 0.8;
+      transition: transform 0.05s linear;
+      will-change: transform, opacity;
+    }
+
+    /* ══════════════════════════════════
+       UNIFIED DATA STORY — scrollytelling
+    ══════════════════════════════════ */
+    #data-story {
+      background:
+        radial-gradient(ellipse at 80% 10%, rgba(var(--accent-rgb), 0.04) 0%, transparent 50%),
+        radial-gradient(ellipse at 10% 90%, rgba(212, 201, 185, 0.06) 0%, transparent 40%),
+        var(--warm-off-white);
+      position: relative;
+      padding: 140px 64px 120px 80px;
+    }
+    .ds-scroll-wrap {
+      display: grid;
+      grid-template-columns: 45% 1fr;
+      gap: 80px;
+      align-items: start;
+    }
+    /* ── Left: scrolling narrative ── */
+    .ds-narrative {
+      position: relative;
+    }
+    /* Grid children may shrink below their content width (prevents mobile overflow) */
+    .ds-narrative, .ds-visual-panel { min-width: 0; }
+    .ds-segment {
+      padding-bottom: 80px;
+    }
+    /* Each visual gets at least one panel-height of reading time,
+       so the last diagram stays in view instead of flashing past. */
+    .ds-segment + .ds-segment {
+      min-height: calc(100vh - 160px);
+    }
+    .ds-segment:last-child { padding-bottom: 0; }
+    .ds-segment-rule {
+      width: 48px;
+      height: 1px;
+      background: rgba(0,0,0,0.12);
+      margin-bottom: 48px;
+    }
+    .ds-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      display: block;
+      margin-bottom: 24px;
+      font-weight: 600;
+    }
+    .ds-headline {
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: clamp(28px, 3.5vw, 40px);
+      color: var(--sepia-black);
+      letter-spacing: 0.02em;
+      margin-bottom: 24px;
+      line-height: 1.15;
+    }
+    .ds-body {
+      font-family: var(--font-body);
+      font-weight: 400;
+      font-size: 16px;
+      color: var(--charcoal);
+      line-height: 1.75;
+    }
+    .ds-body + .ds-body { margin-top: 16px; }
+    /* ── Right: sticky visual panel ── */
+    /* Sticks below the fixed nav and fills the rest of the viewport */
+    .ds-visual-panel {
+      position: sticky;
+      top: 112px;
+      height: calc(100vh - 152px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .ds-visual-slide {
+      position: absolute;
+      inset: 0 0 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.5s ease, transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none;
+    }
+    .ds-visual-slide.ds-active {
+      opacity: 1;
+      transform: none;
+      pointer-events: auto;
+    }
+    /* Let each visual use the column width instead of shrinking to 300px */
+    .ds-visual-slide > .svg-lazy-container,
+    .ds-visual-slide > .mac-window,
+    .ds-visual-slide > .ds-prov-visual {
+      width: 100%;
+      max-width: 560px;
+    }
+    .ds-visual-slide .mt-schematic-svg {
+      max-height: calc(100vh - 240px);
+    }
+    /* Step indicator: which of the three visuals is showing */
+    .ds-steps {
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 20px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      color: var(--mid-grey);
+    }
+    .ds-step { position: relative; padding-top: 10px; transition: color 0.3s ease; }
+    .ds-step::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 1.5px;
+      background: rgba(0,0,0,0.12);
+      transition: background 0.3s ease;
+    }
+    .ds-step.ds-step--active { color: var(--sepia-black); }
+    .ds-step.ds-step--active::before { background: var(--accent); }
+    .ds-prov-visual {
+      background: var(--sepia-black);
+      border-radius: 8px;
+      padding: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      max-width: 480px;
+    }
+    .ds-prov-caption {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--mid-grey);
+      margin-top: 16px;
+      text-align: center;
+      letter-spacing: 0.02em;
+    }
+
+    .reg-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 48px;
+    }
+
+    .reg-table thead th {
+      font-family: var(--font-mono);
+      font-weight: 400;
+      font-size: 10px;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      padding: 16px 0;
+      text-align: left;
+      border-bottom: 1.5px solid rgba(var(--accent-rgb), 0.6);
+    }
+    .reg-table thead th + th { padding-left: 24px; }
+
+    .reg-table tbody td {
+      font-family: var(--font-body);
+      font-weight: 400;
+      font-size: 15px;
+      color: var(--charcoal);
+      padding: 20px 0;
+      vertical-align: top;
+      border-bottom: 1px solid rgba(212, 201, 185, 0.4);
+      line-height: 1.55;
+    }
+    .reg-table tbody td + td { padding-left: 24px; }
+
+    .ds-note {
+      font-family: var(--font-mono);
+      font-weight: 400;
+      font-size: 11px;
+      color: var(--mid-grey);
+      margin-top: 32px;
+      line-height: 1.6;
+    }
+
+    .mt-schematic-svg {
+      width: 100%;
+      height: auto;
+      max-height: 720px;
+      display: block;
+    }
+
+    /* macOS Window */
+    .mac-window {
+      background: var(--sepia-black);
+      border-radius: 8px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+      overflow: hidden;
+      width: 520px;
+      max-width: 100%;
+    }
+    .mac-header {
+      height: 32px;
+      background: var(--charcoal);
+      display: flex;
+      align-items: center;
+      padding: 0 16px;
+      gap: 8px;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .mac-dot { width: 10px; height: 10px; border-radius: 50%; }
+    .mac-close { background: #FF5F56; }
+    .mac-min   { background: #FFBD2E; }
+    .mac-max   { background: #27C93F; }
+    .mac-title {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: rgba(212, 201, 185, 0.4);
+      margin-left: 8px;
+      letter-spacing: 0.02em;
+    }
+    .code-block {
+      padding: 24px 24px 28px 24px;
+      font-family: var(--font-mono);
+      font-weight: 400;
+      font-size: 11px;
+      line-height: 1.8;
+      max-height: 320px;
+      overflow: hidden;
+    }
+
+    .code-struct { color: rgba(212, 201, 185, 0.6); }
+    .code-key    { color: var(--text-label-dark); }
+    .code-str    { color: var(--warm-accent); }
+    .code-bool   { color: rgba(212, 201, 185, 0.8); }
+    .code-note {
+      font-family: var(--font-mono);
+      font-weight: 400;
+      font-size: 11px;
+      color: var(--mid-grey);
+      margin-top: 16px;
+      line-height: 1.6;
+    }
+    /* Cycling last-line shimmer */
+    @keyframes genShimmer {
+      0% { opacity: 0.3; }
+      40% { opacity: 1; }
+      100% { opacity: 1; }
+    }
+    .code-gen-line {
+      display: inline;
+      animation: genShimmer 0.8s ease-out forwards;
+    }
+
+    .dp-mono { font-family: var(--font-mono); font-size: 11px; fill: #FAFAF8; opacity: 1; letter-spacing: 0.1em; text-transform: uppercase; }
+    .dp-sans { font-family: var(--font-sans); font-weight: 600; font-size: 13px; fill: #FFFFFF; }
+    .dp-line { stroke: #D4C9B9; stroke-width: 1.5; fill: none; stroke-dasharray: 3 4; opacity: 0.8; }
+    .dp-path { stroke: #D4C9B9; stroke-width: 1.5; fill: none; opacity: 0.4; }
+    .dp-shape { fill: #1A1A1A; stroke: #4A4A4A; stroke-width: 1; }
+    .dp-bg { fill: #0B0B0B; stroke: #4A4A4A; stroke-width: 1; }
+    .dp-node { fill: #D4C9B9; }
+    .dp-dot { fill: #D4C9B9; }
+
+    /* ══════════════════════════════════
+       SECTION 10 — WORKING WITH US (FAQ)
+    ══════════════════════════════════ */
+    #execution {
+      background: var(--warm-off-white);
+      padding: 120px 64px;
+      border-top: 1px solid rgba(0,0,0,0.05);
+    }
+
+    .exec-headline {
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: 38px;
+      color: var(--sepia-black);
+      letter-spacing: 0.02em;
+      margin-bottom: 64px;
+      text-transform: uppercase;
+    }
+
+    .exec-list {
+      max-width: 720px;
+    }
+
+    .exec-item {
+      border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    }
+
+    .exec-trigger {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      grid-template-rows: auto auto;
+      align-items: center;
+      gap: 2px 16px;
+      width: 100%;
+      padding: 24px 0;
+      background: none;
+      border: none;
+      cursor: pointer;
+      text-align: left;
+      color: inherit;
+      font: inherit;
+    }
+
+    .exec-trigger .exec-num {
+      grid-column: 1;
+      grid-row: 1;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--accent);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      display: block;
+    }
+
+    .exec-trigger .exec-q {
+      grid-column: 1;
+      grid-row: 2;
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: 20px;
+      color: var(--charcoal);
+      margin-top: 8px;
+    }
+
+    .exec-icon {
+      grid-column: 2;
+      grid-row: 1 / -1;
+      align-self: center;
+      color: var(--accent);
+      transition: transform 300ms cubic-bezier(0.19, 1, 0.22, 1);
+    }
+    .exec-trigger[aria-expanded="true"] .exec-icon {
+      transform: rotate(45deg);
+    }
+
+    .exec-panel {
+      display: block;
+      overflow: hidden;
+      max-height: 0;
+      opacity: 0;
+      transition: max-height 400ms cubic-bezier(0.19, 1, 0.22, 1),
+                  opacity 300ms ease;
+    }
+    .exec-panel.is-open {
+      max-height: 300px;
+      opacity: 1;
+    }
+
+    .exec-a {
+      font-family: var(--font-body);
+      font-weight: 400;
+      font-size: 16px;
+      color: var(--charcoal);
+      line-height: 1.7;
+      opacity: 0.9;
+      padding-bottom: 24px;
+    }
+
+    /* ══════════════════════════════════
+       SECTION 11 — CTA
+    ══════════════════════════════════ */
+    #cta {
+      background: 
+        radial-gradient(ellipse at 0% 100%, rgba(var(--accent-rgb), 0.1) 0%, transparent 50%),
+        var(--sepia-black);
+      padding: 160px 64px 140px 80px;
+      position: relative;
+    }
+
+    .cta-headline {
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: 48px;
+      color: var(--warm-off-white);
+      letter-spacing: 0.02em;
+      margin-bottom: 32px;
+      line-height: 1.15;
+    }
+
+    .cta-subline {
+      font-family: var(--font-body);
+      font-weight: 400;
+      font-size: 17px;
+      color: var(--warm-accent);
+      max-width: 560px;
+      line-height: 1.75;
+      margin-bottom: 16px;
+    }
+
+    .cta-note {
+      font-family: var(--font-mono);
+      font-weight: 400;
+      font-size: 11px;
+      color: var(--text-tertiary-dark);
+      margin-bottom: 48px;
+      line-height: 1.6;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--warm-off-white);
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 20px 48px;
+      border-radius: 0;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 200ms, transform 200ms;
+    }
+    .cta-btn:hover { background: var(--accent-hover); transform: translateY(-1px); }
+    .cta-btn:active { transform: translateY(0); }
+    .cta-alt {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.02em;
+      color: var(--text-tertiary-dark);
+      margin-top: 20px;
+      line-height: 1.8;
+    }
+    .cta-alt a { color: var(--warm-off-white); text-decoration: underline; text-underline-offset: 3px; }
+    .cta-copy {
+      font: inherit;
+      color: var(--warm-accent);
+      background: none;
+      border: 1px solid rgba(212, 201, 185, 0.3);
+      padding: 2px 10px;
+      margin-left: 8px;
+      cursor: pointer;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 10px;
+    }
+    .cta-copy:hover { border-color: var(--warm-accent); }
+
+    .cta-footer {
+      font-family: var(--font-mono);
+      font-weight: 400;
+      font-size: 11px;
+      color: var(--text-tertiary-dark);
+      margin-top: 80px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    
+    .disclaimer-text {
+      max-width: 720px;
+      line-height: 1.5;
+    }
+
+    /* ══════════════════════════════════
+       BACK TO TOP BUTTON
+    ══════════════════════════════════ */
+    .back-to-top {
+      position: fixed;
+      bottom: 32px;
+      right: 32px;
+      z-index: 40;
+      width: 48px;
+      height: 48px;
+      background: var(--sepia-black);
+      border: 1px solid rgba(212, 201, 185, 0.2);
+      color: var(--warm-accent);
+      font-size: 18px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(12px);
+      transition: opacity 0.3s, transform 0.3s, background 0.2s, border-color 0.2s;
+    }
+    .back-to-top.visible {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+    .back-to-top:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--warm-off-white);
+    }
+
+    /* ══════════════════════════════════
+       NAV SCROLL STATE (blur + darken)
+    ══════════════════════════════════ */
+    .global-nav.scrolled {
+      background: rgba(15, 15, 14, 0.7);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      mix-blend-mode: normal;
+      transition: background 0.4s, backdrop-filter 0.4s;
+    }
+
+    /* ══════════════════════════════════
+       HERO SCROLL FADE
+    ══════════════════════════════════ */
+    .hero-content-fade {
+      transition: opacity 0.05s linear;
+    }
+
+    /* ══════════════════════════════════
+       TRANSITION BAND — CSS-only parallax
+    ══════════════════════════════════ */
+
+    /* ══════════════════════════════════
+       COOKIE CONSENT BANNER
+    ══════════════════════════════════ */
+    .cookie-banner {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 60;
+      background: var(--charcoal);
+      border-top: 1px solid rgba(212, 201, 185, 0.1);
+      padding: 20px 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      transform: translateY(100%);
+      transition: transform 0.4s cubic-bezier(0.19, 1, 0.22, 1);
+    }
+    .cookie-banner.visible {
+      transform: translateY(0);
+    }
+    .cookie-banner.dismissed {
+      transform: translateY(100%);
+    }
+    .cookie-text {
+      font-family: var(--font-body);
+      font-size: 13px;
+      color: var(--warm-accent);
+      line-height: 1.5;
+      flex: 1;
+    }
+    .cookie-text a {
+      color: var(--warm-off-white);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    .cookie-actions {
+      display: flex;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+    .cookie-btn {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 10px 20px;
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s;
+    }
+    .cookie-btn--accept {
+      background: var(--accent);
+      color: var(--warm-off-white);
+    }
+    .cookie-btn--accept:hover {
+      background: var(--accent-hover);
+    }
+    .cookie-btn--decline {
+      background: transparent;
+      color: var(--warm-accent);
+      border: 1px solid rgba(212, 201, 185, 0.25);
+    }
+    .cookie-btn--decline:hover {
+      border-color: var(--warm-accent);
+    }
+
+    /* ══════════════════════════════════
+       SVG LAZY CONTAINERS
+    ══════════════════════════════════ */
+    .svg-lazy-container {
+      min-height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .svg-lazy-container svg {
+      opacity: 0;
+      transition: opacity 0.6s ease;
+    }
+    .svg-lazy-container.loaded svg {
+      opacity: 1;
+    }
+
+    /* ══════════════════════════════════
+       SECTION 3B — MERINO-WALK INTRODUCTION
+    ══════════════════════════════════ */
+    .mw-intro {
+      background: var(--sepia-black);
+      padding: 160px 0 140px 80px;
+      position: relative;
+      overflow: hidden;
+    }
+    .mw-intro-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      align-items: center;
+    }
+    .mw-intro-text {
+      padding-right: 64px;
+      position: relative;
+      z-index: 2;
+    }
+    .mw-intro-label {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--text-label-dark);
+      display: block;
+      margin-bottom: 16px;
+    }
+    .mw-intro-headline {
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: clamp(48px, 6.5vw, 96px);
+      color: var(--warm-off-white);
+      letter-spacing: 0.02em;
+      line-height: 0.9;
+      margin-bottom: 32px;
+    }
+    /* "Superfine" sits above "Merino-Walk" as a lighter first line */
+    .mw-intro-headline-pre {
+      display: block;
+      font-weight: 300;
+      font-size: 0.5em;
+      letter-spacing: 0.06em;
+      line-height: 1.2;
+      color: var(--warm-accent);
+    }
+    .mw-intro-descriptor {
+      font-family: var(--font-body);
+      font-weight: 400;
+      font-size: 18px;
+      color: var(--warm-accent);
+      line-height: 1.7;
+      max-width: 480px;
+    }
+    .mw-specs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px 40px;
+      margin-top: 56px;
+    }
+    .mw-spec {
+      padding: 24px 0;
+      border-top: 1px solid rgba(212, 201, 185, 0.15);
+    }
+    .mw-spec-value {
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: 48px;
+      color: var(--warm-off-white);
+      line-height: 1;
+    }
+    /* Text-variant: sized down from the numeric 48px to a readable display weight */
+    .mw-spec-value--text {
+      font-size: 28px;
+      letter-spacing: -0.01em;
+      line-height: 1.1;
+      display: block;
+    }
+    .mw-spec-unit {
+      font-family: var(--font-mono);
+      font-size: 16px;
+      color: var(--text-label-dark);
+      letter-spacing: 0.05em;
+      margin-left: 4px;
+    }
+    .mw-spec-label {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-secondary-dark);
+      margin-top: 12px;
+    }
+
+    /* Formats: yarn and cloth */
+    .mw-formats {
+      margin-top: 56px;
+      padding-top: 40px;
+      border-top: 1px solid rgba(212, 201, 185, 0.12);
+    }
+    .mw-formats-label {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-label-dark);
+      margin-bottom: 16px;
+    }
+    .mw-formats-intro {
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.7;
+      color: var(--text-secondary-dark);
+      max-width: 520px;
+    }
+    .mw-formats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      margin-top: 32px;
+    }
+    .mw-format-num {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      color: var(--accent-light);
+      margin-bottom: 10px;
+    }
+    .mw-format-name {
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: 22px;
+      color: var(--warm-off-white);
+      margin-bottom: 10px;
+    }
+    .mw-format-body {
+      font-family: var(--font-body);
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--text-secondary-dark);
+    }
+    .mw-formats-note {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.04em;
+      color: var(--text-tertiary-dark);
+      margin-top: 28px;
+    }
+    @media (max-width: 768px) {
+      .mw-formats-grid { grid-template-columns: 1fr; gap: 28px; }
+    }
+
+    /* Creed coda in Merino-Walk intro */
+    .mw-creed {
+      margin-top: 56px;
+      padding-top: 40px;
+      border-top: 1px solid rgba(212, 201, 185, 0.12);
+    }
+    .mw-creed-line {
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--warm-accent);
+      line-height: 2.4;
+    }
+    /* ── Merino-Walk video frame ── */
+    .mw-video-frame {
+      position: relative;
+      width: calc(100% + 40px);
+      height: 100%;
+      min-height: 520px;
+      overflow: hidden;
+    }
+    .mw-video-frame video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: right center;
+      opacity: 0;
+      transition: opacity 0.05s linear;
+    }
+    .mw-video-frame::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 120px;
+      height: 100%;
+      background: linear-gradient(to right, var(--sepia-black), transparent);
+      z-index: 1;
+      pointer-events: none;
+    }
+    .mw-video-frame::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(to bottom, var(--sepia-black) 0%, transparent 8%),
+        linear-gradient(to top, var(--sepia-black) 0%, transparent 8%);
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    /* ══════════════════════════════════
+       RESPONSIVE — 1024px & 768px
+    ══════════════════════════════════ */
+    @media (max-width: 1024px) {
+      .ds-scroll-wrap { grid-template-columns: 1fr 1fr; gap: 48px; }
+      .mt-schematic-svg { max-width: 500px; margin: 40px auto 0; }
+      .mw-intro-grid { grid-template-columns: 1fr; gap: 48px; }
+      .mw-intro-text { padding-right: 64px; }
+      .mw-video-frame { width: calc(100% + 80px); min-height: 360px; margin-left: -80px; }
+      .mw-specs { grid-template-columns: 1fr 1fr; gap: 32px; }
+      .feature-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
+    }
+
+    @media (max-width: 768px) {
+      .global-nav { padding: 20px 32px; }
+      .nav-links { display: none; }
+      .hamburger-btn { display: block; }
+      .mobile-drawer { display: flex; }
+      .global-nav .nav-lang { display: none; }
+
+      /* Orientation device mobile */
+      .orientation-device { flex-direction: column; }
+      .orientation-panel { padding: 48px 32px; }
+      .orientation-panel--dark { border-right: none; border-bottom: 1px solid rgba(var(--accent-rgb), 0.2); }
+      .orientation-body { font-size: 15px; }
+
+      /* Transition pivot mobile */
+      .transition-line { font-size: 20px; }
+      
+      #hero { padding: 120px 32px 96px 32px; justify-content: center; }
+      .hero-headline { font-size: 36px; }
+      .hero-descriptor { font-size: 15px; }
+      .hero-subline { font-size: 15px; letter-spacing: 0.1em; }
+      .hero-bottom { flex-direction: column; gap: 40px; margin-top: 40px; }
+      .hero-terminal { width: 100%; }
+      .terminal-line { white-space: normal; }
+
+      #problem { padding: 80px 32px; }
+      .problem-headline { font-size: 28px; max-width: 100%; }
+      .problem-grid { grid-template-columns: 1fr; gap: 48px; }
+      .problem-body { padding-right: 0; padding-top: 0; }
+      .data-cards { padding-left: 0; margin-left: 0; }
+
+      #circularity { padding: 24px 32px 80px; }
+      .circularity-line1 { font-size: clamp(26px, 4vw, 36px); }
+      .circularity-line2 { font-size: clamp(22px, 3vw, 30px); }
+
+      .mw-intro { padding: 100px 32px; }
+      .mw-intro-text { padding-right: 0; }
+      .mw-intro-headline { font-size: 44px; }
+      .mw-video-frame { width: calc(100% + 64px); margin-left: -32px; min-height: 280px; }
+      .mw-specs { grid-template-columns: 1fr 1fr; gap: 32px 24px; }
+      .mw-spec-value { font-size: 36px; }
+      .mw-spec-value--text { font-size: 22px; }
+
+      #material { padding: 80px 32px; }
+      .material-headline { font-size: 28px; }
+      .feature-grid { grid-template-columns: 1fr; gap: 0; }
+
+      .philosophy-section { padding: 100px 32px; }
+      .philosophy-main { font-size: 32px; }
+
+      #data-story { padding: 80px 24px 60px; }
+      .ds-scroll-wrap { grid-template-columns: 1fr; gap: 40px; }
+      .ds-visual-panel { position: relative; top: auto; height: auto; flex-direction: column; gap: 48px; }
+      .ds-visual-slide { position: relative; inset: auto; opacity: 1; transform: none; pointer-events: auto; width: 100%; }
+      .ds-segment + .ds-segment { min-height: 0; }
+      .ds-steps { display: none; }
+      .ds-headline { font-size: 24px; }
+      .mac-window { max-width: 100%; }
+      .reg-table thead th, .reg-table tbody td { font-size: 13px; }
+      .reg-table thead th + th, .reg-table tbody td + td { padding-left: 12px; }
+
+      #execution { padding: 80px 32px; }
+      .exec-headline { font-size: 28px; margin-bottom: 40px; }
+
+      #cta { padding: 100px 32px; }
+      .cta-headline { font-size: 32px; }
+
+      .cookie-banner { padding: 16px 24px; flex-direction: column; align-items: flex-start; }
+      .cookie-actions { width: 100%; }
+      .cookie-btn { flex: 1; text-align: center; }
+      .back-to-top { bottom: 24px; right: 24px; width: 40px; height: 40px; font-size: 14px; }
+    }
+
+    /* ══════════════════════════════════════════════════════════════
+       DESIGN REVIEW FIXES (2026-12-08)
+       Red/blue-team review: legibility, calmer motion, phone path to the
+       briefing email, keyboard and screen-reader fixes. Kept together and
+       last in the stylesheet so these rules win over earlier ones.
+    ══════════════════════════════════════════════════════════════ */
+
+    /* ── Nav: solid from the first frame, readable over any image ── */
+    .global-nav,
+    .global-nav.scrolled {
+      mix-blend-mode: normal;
+      background: var(--sepia-black);
+      backdrop-filter: none;
+      -webkit-backdrop-filter: none;
+      padding-top: 14px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(212, 201, 185, 0.12);
+    }
+    .global-nav :focus-visible { outline: 2px solid var(--warm-off-white); outline-offset: 3px; box-shadow: none; }
+    .nav-logo a { display: inline-block; padding: 6px 0; }
+    .nav-link { display: inline-block; padding: 15px 2px; }
+    .nav-btn { white-space: nowrap; display: inline-block; padding: 14px 22px; }
+    .nav-cta-mobile { display: none; }
+
+    /* ── Hero: darker ground behind the words; terminal on its own quiet panel ── */
+    .hero-image-overlay {
+      background:
+        linear-gradient(90deg, rgba(15, 15, 14, 0.82) 0%, rgba(15, 15, 14, 0.62) 50%, rgba(15, 15, 14, 0.35) 100%),
+        linear-gradient(to top, rgba(15, 15, 14, 0.9) 0%, transparent 45%);
+    }
+    .hero-terminal {
+      background: rgba(15, 15, 14, 0.62);
+      padding: 16px 22px;
+      border-left: 1px solid rgba(212, 201, 185, 0.25);
+    }
+    .hero-descriptor { color: var(--warm-off-white); }
+
+    /* ── Shorter, calmer entrances: everything readable within about 0.4s ── */
+    .hero-left { animation-duration: 0.5s; animation-delay: 0s; }
+    .hero-descriptor { animation-duration: 0.5s; animation-delay: 0.1s; }
+    .hero-subline { animation-duration: 0.5s; animation-delay: 0.15s; }
+    .hero-terminal { animation-duration: 0.5s; animation-delay: 0.1s; }
+    .reveal, .reveal .reveal-child { transition-duration: 350ms; }
+    .reveal.visible .reveal-child:nth-child(2) { transition-delay: 60ms; }
+    .reveal.visible .reveal-child:nth-child(3) { transition-delay: 120ms; }
+    .reveal.visible .reveal-child:nth-child(4) { transition-delay: 180ms; }
+    .reveal.visible .reveal-child:nth-child(5) { transition-delay: 240ms; }
+    .reveal.visible .reveal-child:nth-child(6) { transition-delay: 300ms; }
+    .philosophy-main { transition: opacity 0.6s ease, transform 0.6s ease, text-shadow 0.6s ease; }
+
+    /* ── "Disassembly." stays readable; only its aria-hidden echo drifts ── */
+    #disassembleWord { position: relative; display: inline-block; }
+    .disassemble-echo { position: absolute; left: 0; top: 0; white-space: nowrap; pointer-events: none; }
+    .disassemble-echo .disassemble-letter { display: inline-block; opacity: 0; }
+
+    /* ── Small labels: 12px floor; diagram label darker ── */
+    .espr-tag, .mw-spec-label, .data-card-label, .ds-step { font-size: 12px; }
+    .mt-schematic-svg .mt-svg-zone-label { fill: #6B6B6B; }
+    .ds-step { cursor: default; }
+
+    /* ── FAQ: heading wraps the button ── */
+    .exec-heading { margin: 0; font: inherit; }
+
+    /* ── Problem section: "Why this matters" toggle (phones only; open on larger screens) ── */
+    .problem-more > summary { display: none; }
+
+    /* ── Video: quiet label and a pause control ── */
+    .video-label, .video-toggle {
+      position: absolute;
+      z-index: 3;
+      bottom: 16px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(250, 250, 248, 0.85);
+    }
+    .video-label { left: 56px; pointer-events: none; }
+    .video-toggle {
+      right: 24px;
+      background: rgba(15, 15, 14, 0.6);
+      border: 1px solid rgba(212, 201, 185, 0.35);
+      padding: 12px 16px;
+      min-height: 44px;
+      cursor: pointer;
+    }
+    .video-toggle:hover { border-color: var(--warm-accent); }
+
+    /* ── Footer: its own landmark, readable legal line, generous tap areas ── */
+    #cta { padding-bottom: 72px; background: var(--sepia-black); }
+    .site-footer {
+      position: relative;
+      background: var(--sepia-black);
+      padding: 0 64px 120px 80px;
+    }
+    .site-footer .cta-footer { margin-top: 0; color: var(--text-secondary-dark); }
+    .site-footer .legal-line a { color: inherit; text-decoration: underline; text-underline-offset: 3px; padding: 15px 0; }
+    .cta-alt a { padding: 15px 0; }
+    .cta-copy { min-height: 32px; padding: 6px 12px; }
+
+    /* ── Drawer: email address and Copy under the button ── */
+    .drawer-alt {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.04em;
+      text-transform: none;
+      color: var(--text-tertiary-dark);
+      text-align: center;
+      max-width: 300px;
+      line-height: 1.8;
+      margin-top: -16px;
+    }
+    .mobile-drawer .drawer-alt a { padding: 12px 0; text-transform: none; letter-spacing: 0.02em; text-decoration: underline; }
+
+    /* ── Framing notice (only shown if another site embeds this page) ── */
+    .frame-notice {
+      position: fixed; inset: auto 0 0 0; z-index: 200;
+      margin: 0; padding: 12px 16px;
+      background: var(--accent); color: var(--warm-off-white);
+      font-family: var(--font-mono); font-size: 12px; text-align: center;
+    }
+
+    @media (max-width: 768px) {
+      .global-nav, .global-nav.scrolled { padding: 10px 20px; }
+      .nav-cta-mobile {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        margin-left: auto;
+        margin-right: 8px;
+        padding: 0 14px;
+        border: 1px solid rgba(250, 250, 248, 0.6);
+        color: var(--warm-off-white);
+        font-family: var(--font-mono);
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        text-decoration: none;
+        white-space: nowrap;
+      }
+      .hamburger-btn { min-width: 44px; min-height: 44px; }
+      .hero-image-overlay { background: rgba(15, 15, 14, 0.72); }
+      .hero-terminal { padding: 12px 16px; }
+
+      /* Material first on phones: the two-panel overview repeats the hero, so it steps aside */
+      .orientation-device { display: none; }
+
+      .problem-more > summary {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        cursor: pointer;
+        font-family: var(--font-mono);
+        font-size: 12px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--warm-off-white);
+        border-bottom: 1px solid rgba(212, 201, 185, 0.4);
+        list-style: none;
+      }
+      .problem-more > summary::-webkit-details-marker { display: none; }
+      .problem-more > summary::after { content: '\00a0+'; }
+      .problem-more[open] > summary::after { content: '\00a0\2212'; }
+      .problem-more[open] > summary { margin-bottom: 32px; }
+
+      .code-block { max-height: 240px; overflow: auto; }
+      .back-to-top { display: none; }
+      .cta-btn { display: block; text-align: center; padding: 18px 16px; letter-spacing: 0.06em; }
+      .site-footer { padding: 0 32px 80px; }
+      .video-label { left: 32px; }
+    }
+
+    /* Very narrow phones (e.g. 320px): keep logo, briefing button and menu button on screen */
+    @media (max-width: 374px) {
+      .global-nav, .global-nav.scrolled { padding-left: 14px; padding-right: 10px; }
+      .nav-logo img { height: 24px; }
+      .nav-cta-mobile { padding: 0 10px; margin-right: 4px; letter-spacing: 0.06em; }
+    }
+
+    @media (max-height: 500px) {
+      .global-nav, .global-nav.scrolled { padding-top: 6px; padding-bottom: 6px; }
+    }
+
+    /* ── Reduced motion: a still page. Last on purpose, so it wins. ── */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-delay: 0s !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        transition-delay: 0s !important;
+        scroll-behavior: auto !important;
+      }
+      .reveal, .reveal .reveal-child, .terminal-line,
+      .philosophy-main, .mw-video-frame video { opacity: 1 !important; transform: none !important; }
+      .disassemble-echo { display: none !important; }
+      .transition-line { transform: none !important; }
+      .scroll-indicator { animation: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Skip to content for keyboard users -->
+  <a href="#hero" class="skip-link">Skip to content</a>
+
+  <!-- ══════════════════════════════════════════
+       COOKIE CONSENT (GDPR)
+  ══════════════════════════════════════════ -->
+  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent">
+    <p class="cookie-text">
+      This site uses essential cookies to ensure functionality. No tracking or advertising cookies are used.
+      <a href="privacy.html">Privacy policy</a>.
+    </p>
+    <div class="cookie-actions">
+      <button class="cookie-btn cookie-btn--accept" id="cookieAccept">Accept</button>
+      <button class="cookie-btn cookie-btn--decline" id="cookieDecline">Decline</button>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       GLOBAL NAVIGATION
+  ══════════════════════════════════════════ -->
+  <header class="site-header">
+  <nav class="global-nav" aria-label="Primary navigation">
+    <div class="nav-logo">
+      <a href="#">
+        <img src="assets/images/logo-wordmark-white.svg" alt="MONO•TERRA™ home">
+      </a>
+    </div>
+    <div class="nav-links">
+      <a href="#merino-walk" class="nav-link"><span aria-hidden="true">[ </span>The Material<span aria-hidden="true"> ]</span></a>
+      <a href="#data-story" class="nav-link"><span aria-hidden="true">[ </span>The Data<span aria-hidden="true"> ]</span></a>
+      <a href="#execution" class="nav-link"><span aria-hidden="true">[ </span>FAQ<span aria-hidden="true"> ]</span></a>
+      <!-- Language switcher (.nav-lang) removed until FR/IT pages exist; restore alongside their hreflang tags. -->
+      <a href="mailto:info@monoterra.eu?subject=Technical%20briefing%20request%20%E2%80%93%20%5BCompany%5D&body=Hello%20MONO%E2%80%A2TERRA%20team%2C%0D%0A%0D%0AI%20would%20like%20to%20request%20a%20technical%20briefing.%0D%0A%0D%0AName%3A%20%5B%20%5D%0D%0ACompany%3A%20%5B%20%5D%0D%0AFormat%20%28yarn%20%2F%20cloth%20%2F%20both%29%3A%20%5B%20%5D%0D%0AVolume%20and%20timing%20%28optional%29%3A%20%5B%20%5D%0D%0A%0D%0AKind%20regards%2C%0D%0A" class="nav-btn">Request Technical Briefing</a>
+    </div>
+    <a class="nav-cta-mobile" href="mailto:info@monoterra.eu?subject=Technical%20briefing%20request%20%E2%80%93%20%5BCompany%5D&body=Hello%20MONO%E2%80%A2TERRA%20team%2C%0D%0A%0D%0AI%20would%20like%20to%20request%20a%20technical%20briefing.%0D%0A%0D%0AName%3A%20%5B%20%5D%0D%0ACompany%3A%20%5B%20%5D%0D%0AFormat%20%28yarn%20%2F%20cloth%20%2F%20both%29%3A%20%5B%20%5D%0D%0AVolume%20and%20timing%20%28optional%29%3A%20%5B%20%5D%0D%0A%0D%0AKind%20regards%2C%0D%0A">Request briefing</a>
+    <button class="hamburger-btn" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Open menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" role="dialog" aria-label="Navigation menu">
+    <a href="#hero">Home</a>
+    <a href="#merino-walk">The Material</a>
+    <a href="#data-story">The Data</a>
+    <a href="#execution">FAQ</a>
+    <a href="mailto:info@monoterra.eu?subject=Technical%20briefing%20request%20%E2%80%93%20%5BCompany%5D&body=Hello%20MONO%E2%80%A2TERRA%20team%2C%0D%0A%0D%0AI%20would%20like%20to%20request%20a%20technical%20briefing.%0D%0A%0D%0AName%3A%20%5B%20%5D%0D%0ACompany%3A%20%5B%20%5D%0D%0AFormat%20%28yarn%20%2F%20cloth%20%2F%20both%29%3A%20%5B%20%5D%0D%0AVolume%20and%20timing%20%28optional%29%3A%20%5B%20%5D%0D%0A%0D%0AKind%20regards%2C%0D%0A" class="nav-btn">Request Technical Briefing</a>
+    <p class="drawer-alt">Opens a draft in your email client. Or write to <a href="mailto:info@monoterra.eu">info@monoterra.eu</a> <button type="button" class="cta-copy" data-copy="info@monoterra.eu">Copy</button></p>
+  </div>
+
+  <main>
+    <!-- ══════════════════════════════════════════
+         SECTION 1 — HERO
+    ══════════════════════════════════════════ -->
+    <section id="hero" aria-label="Hero" class="grain-texture">
+
+      <!-- HERO BACKGROUND IMAGE -->
+      <div class="hero-image-wrapper" aria-hidden="true">
+        <picture>
+          <source srcset="assets/images/hero-landing.avif" type="image/avif">
+          <source srcset="assets/images/hero-landing.webp" type="image/webp">
+          <img class="hero-image" src="assets/images/hero-landing.jpg" alt="" fetchpriority="high" decoding="async">
+        </picture>
+        <div class="hero-image-overlay"></div>
+      </div>
+
+      <!-- Diagonal accent stripe -->
+      <div class="diagonal-stripe" style="left: 15%; top: -50%;" aria-hidden="true"></div>
+
+      <div class="hero-content-fade" id="heroContentFade">
+
+        <div class="hero-bottom">
+          <div class="hero-left">
+            <h1 class="hero-headline">A SINGLE-ORIGIN MERINO HOUSE BUILT FOR THE <span class="highlight-tag">ACCOUNTABILITY</span> ERA.</h1>
+            <p class="hero-descriptor">Yarns and cloth for brands shaping the space between fashion and performance, each batch documented to Tier 4. Formed mechanically.</p>
+            <p class="hero-subline">Quiet Performance. Unbroken Traceability.</p>
+          </div>
+
+        <div class="hero-terminal" id="heroTerminal" aria-label="House principles">
+          <div class="terminal-line" data-delay="0">
+            <span class="terminal-label">Practice</span><span class="terminal-sep">&middot;</span><span class="terminal-value">Single-origin merino house</span>
+          </div>
+          <div class="terminal-line" data-delay="1">
+            <span class="terminal-label">Method</span><span class="terminal-sep">&middot;</span><span class="terminal-value">Formed, not treated.</span>
+          </div>
+          <div class="terminal-line" data-delay="2">
+            <span class="terminal-label">Fibres</span><span class="terminal-sep">&middot;</span><span class="terminal-value">Natural fibres only</span>
+          </div>
+          <div class="terminal-line" data-delay="3">
+            <span class="terminal-label">First Material</span><span class="terminal-sep">&middot;</span><span class="terminal-value">Superfine Merino-Walk</span>
+          </div>
+          <div class="terminal-line" data-delay="4">
+            <span class="terminal-label">Record</span><span class="terminal-sep">&middot;</span><span class="terminal-value">Batch-level &middot; EPCIS 2.0 in progress</span>
+          </div>
+          <div class="terminal-line" data-delay="5">
+            <span class="terminal-label">Field</span><span class="terminal-sep">&middot;</span><span class="terminal-value">Between fashion and performance</span>
+          </div>
+        </div>
+      </div>
+
+      </div><!-- end .hero-content-fade -->
+
+      <div class="scroll-indicator" aria-hidden="true">&#9662;</div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         SECTION 1B — TWO-FACET ORIENTATION DEVICE
+    ══════════════════════════════════════════ -->
+    <section class="orientation-device" aria-label="Two-facet proposition overview">
+      <div class="orientation-panel orientation-panel--dark reveal" role="region" aria-label="Quiet Performance">
+        <span class="orientation-label reveal-child">Quiet Performance</span>
+        <p class="orientation-body reveal-child">
+          Natural fibres only. No synthetic fibres, no synthetic coatings, no functional finishes. Formed mechanically, for garments that sit between fashion and performance.
+        </p>
+        <a href="#merino-walk" class="orientation-cue reveal-child">The material <span aria-hidden="true">&#8595;</span></a>
+      </div>
+      <div class="orientation-panel orientation-panel--light reveal" role="region" aria-label="Unbroken Traceability">
+        <span class="orientation-label reveal-child" style="transition-delay: 200ms;">Unbroken Traceability</span>
+        <p class="orientation-body reveal-child" style="transition-delay: 200ms;">
+          Every batch arrives with its own record: the fibre's origin and test results, and each step it took to reach you. One chain of custody, structured for your reporting.
+        </p>
+        <a href="#data-story" class="orientation-cue reveal-child" style="transition-delay: 200ms;">The data <span aria-hidden="true">&#8595;</span></a>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         SECTION 3 — MERINO-WALK INTRODUCTION
+    ══════════════════════════════════════════ -->
+    <section id="merino-walk" class="mw-intro grain-texture" aria-labelledby="mw-intro-headline">
+      <div class="mw-intro-grid">
+        <div class="mw-intro-text reveal">
+          <span class="mw-intro-label reveal-child">Introducing</span>
+          <h2 class="mw-intro-headline reveal-child" id="mw-intro-headline"><span class="mw-intro-headline-pre">Superfine</span> Merino-Walk</h2>
+          <p class="mw-intro-descriptor reveal-child">The first material from the house. A designer cloth for garments meant to be worn, knitted and mechanically milled in single-estate superfine merino. Nothing added, nothing approximated.</p>
+          <div class="mw-specs reveal-child">
+            <div class="mw-spec">
+              <span class="mw-spec-value mw-spec-value--text">Milled</span>
+              <span class="mw-spec-label">Construction</span>
+            </div>
+            <div class="mw-spec">
+              <span class="mw-spec-value mw-spec-value--text">100% Merino</span>
+              <span class="mw-spec-label">Composition &middot; Non-superwash</span>
+            </div>
+            <div class="mw-spec">
+              <span class="mw-spec-value mw-spec-value--text">Mechanical</span>
+              <span class="mw-spec-label">Finishing &middot; No synthetic coatings. No functional finishes.</span>
+            </div>
+            <div class="mw-spec">
+              <span class="mw-spec-value mw-spec-value--text">Single-estate</span>
+              <span class="mw-spec-label">Provenance per batch &middot; Australian merino</span>
+            </div>
+            <div class="mw-spec">
+              <span class="mw-spec-value mw-spec-value--text">17&#xB5;m</span>
+              <span class="mw-spec-label">Fibre diameter &middot; AWTA presale test</span>
+            </div>
+            <div class="mw-spec">
+              <span class="mw-spec-value mw-spec-value--text">Victoria, Australia</span>
+              <span class="mw-spec-label">Grower Partner 001 &middot; Single estate</span>
+            </div>
+          </div>
+          <div class="mw-formats reveal-child" role="group" aria-labelledby="mw-formats-label">
+            <span class="mw-formats-label" id="mw-formats-label">Formats</span>
+            <p class="mw-formats-intro">Two ways to work with it. Both come from the same single-estate lot and carry the same batch record.</p>
+            <div class="mw-formats-grid">
+              <div class="mw-format">
+                <span class="mw-format-num">01</span>
+                <h3 class="mw-format-name">Yarn</h3>
+                <p class="mw-format-body">Machine-knitting yarn, spun for Superfine Merino-Walk. Knit on your own machines and mill the fabric in-house, or we can arrange the milling.</p>
+              </div>
+              <div class="mw-format">
+                <span class="mw-format-num">02</span>
+                <h3 class="mw-format-name">Cloth</h3>
+                <p class="mw-format-body">Superfine Merino-Walk, knitted and milled at full width. Ready to cut.</p>
+              </div>
+            </div>
+            <p class="mw-formats-note">Available from the second production round. Further yarns are in development.</p>
+          </div>
+          <div class="mw-creed reveal-child">
+            <p class="mw-creed-line">Formed, not treated.</p>
+            <p class="mw-creed-line">One origin. One fibre.</p>
+          </div>
+        </div>
+        <div class="mw-video-frame">
+          <video id="mwVideo" data-src="assets/video/merino-walk-macro.mp4" preload="none" loop muted playsinline aria-hidden="true"></video>
+          <span class="video-label">Visualisation</span>
+          <button type="button" class="video-toggle" id="videoToggle" aria-controls="mwVideo">Pause</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         SECTION 3B — MERINO-WALK CIRCULARITY
+    ══════════════════════════════════════════ -->
+    <section id="circularity" class="grain-texture" aria-labelledby="circularity-headline">
+      <div class="reveal">
+        <span class="mw-intro-label reveal-child">Merino-Walk &middot; End of life</span>
+        <h2 id="circularity-headline" style="margin:0;">
+          <span class="circularity-line1 reveal-child" id="circLine1">Circular by Design.</span>
+          <span class="circularity-line2 reveal-child" id="circLine2">Not by <span id="disassembleWord">Disassembly.</span></span>
+        </h2>
+        <div class="circularity-rule reveal-child" aria-hidden="true"></div>
+        <p class="circularity-body reveal-child">
+          Merino-Walk is one fibre: 100% merino wool, with no synthetic components or coatings, so the cloth needs no fibre separation before mechanical wool recycling. Your trims and linings decide the rest.
+        </p>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         SECTION 4 — THE MATERIAL: MERINO-WALK
+    ══════════════════════════════════════════ -->
+    <section id="material" aria-labelledby="material-headline" class="grain-texture">
+      <div class="material-rule" aria-hidden="true"></div>
+      <div class="material-bg-text" aria-hidden="true">MERINO-WALK</div>
+
+      <div class="material-content">
+        <div class="reveal">
+          <h2 class="material-headline reveal-child" id="material-headline">One untreated fibre. Mechanically finished.</h2>
+
+          <div class="feature-grid reveal-child">
+            <article class="feature-card" data-accordion>
+              <button class="feature-card-trigger" aria-expanded="false" aria-controls="feature-panel-1" id="feature-trigger-1">
+                <span class="feature-block-label">Mono-Material</span>
+                <span class="espr-tag">End of life</span>
+                <svg class="feature-card-icon" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><line x1="7" y1="2" x2="7" y2="12" stroke="currentColor" stroke-width="1.2"/><line x1="2" y1="7" x2="12" y2="7" stroke="currentColor" stroke-width="1.2"/></svg>
+              </button>
+              <div class="feature-card-panel" id="feature-panel-1" role="region" aria-labelledby="feature-trigger-1">
+                <p class="feature-block-body">One fibre throughout, with no synthetic components or coatings: no microplastic generation pathway in consumer use, and no fibre separation before recycling.</p>
+              </div>
+            </article>
+            <article class="feature-card" data-accordion>
+              <button class="feature-card-trigger" aria-expanded="false" aria-controls="feature-panel-2" id="feature-trigger-2">
+                <span class="feature-block-label">Mechanically Finished</span>
+                <span class="espr-tag">Finishing</span>
+                <svg class="feature-card-icon" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><line x1="7" y1="2" x2="7" y2="12" stroke="currentColor" stroke-width="1.2"/><line x1="2" y1="7" x2="12" y2="7" stroke="currentColor" stroke-width="1.2"/></svg>
+              </button>
+              <div class="feature-card-panel" id="feature-panel-2" role="region" aria-labelledby="feature-trigger-2">
+                <p class="feature-block-body">No chlorine-based shrink treatment. No synthetic coatings. No functional finishes. Structure formed by mechanical milling.</p>
+              </div>
+            </article>
+            <article class="feature-card" data-accordion>
+              <button class="feature-card-trigger" aria-expanded="false" aria-controls="feature-panel-4" id="feature-trigger-4">
+                <span class="feature-block-label">Unbroken Traceability</span>
+                <span class="espr-tag">Provenance</span>
+                <svg class="feature-card-icon" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><line x1="7" y1="2" x2="7" y2="12" stroke="currentColor" stroke-width="1.2"/><line x1="2" y1="7" x2="12" y2="7" stroke="currentColor" stroke-width="1.2"/></svg>
+              </button>
+              <div class="feature-card-panel" id="feature-panel-4" role="region" aria-labelledby="feature-trigger-4">
+                <p class="feature-block-body">One estate per batch, kept separate from fleece to finished cloth, with the documents to show it. Digitally traceable from the 2026 clip onward.</p>
+              </div>
+            </article>
+            <article class="feature-card" data-accordion>
+              <button class="feature-card-trigger" aria-expanded="false" aria-controls="feature-panel-5" id="feature-trigger-5">
+                <span class="feature-block-label">Fibre Fineness</span>
+                <span class="espr-tag">Fibre</span>
+                <svg class="feature-card-icon" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><line x1="7" y1="2" x2="7" y2="12" stroke="currentColor" stroke-width="1.2"/><line x1="2" y1="7" x2="12" y2="7" stroke="currentColor" stroke-width="1.2"/></svg>
+              </button>
+              <div class="feature-card-panel" id="feature-panel-5" role="region" aria-labelledby="feature-trigger-5">
+                <p class="feature-block-body">About 17 µm on the current batch: superfine merino, independently tested by AWTA lot by lot.</p>
+              </div>
+            </article>
+            <article class="feature-card" data-accordion>
+              <button class="feature-card-trigger" aria-expanded="false" aria-controls="feature-panel-6" id="feature-trigger-6">
+                <span class="feature-block-label">Odour Resistance</span>
+                <span class="espr-tag">In wear</span>
+                <svg class="feature-card-icon" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><line x1="7" y1="2" x2="7" y2="12" stroke="currentColor" stroke-width="1.2"/><line x1="2" y1="7" x2="12" y2="7" stroke="currentColor" stroke-width="1.2"/></svg>
+              </button>
+              <div class="feature-card-panel" id="feature-panel-6" role="region" aria-labelledby="feature-trigger-6">
+                <p class="feature-block-body">Wool fibre resists odour build-up, a property documented in published wear trials. No antimicrobial treatment is applied.</p>
+              </div>
+            </article>
+            <article class="feature-card" data-accordion>
+              <button class="feature-card-trigger" aria-expanded="false" aria-controls="feature-panel-7" id="feature-trigger-7">
+                <span class="feature-block-label">Natural Stretch Recovery</span>
+                <span class="espr-tag">In wear</span>
+                <svg class="feature-card-icon" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><line x1="7" y1="2" x2="7" y2="12" stroke="currentColor" stroke-width="1.2"/><line x1="2" y1="7" x2="12" y2="7" stroke="currentColor" stroke-width="1.2"/></svg>
+              </button>
+              <div class="feature-card-panel" id="feature-panel-7" role="region" aria-labelledby="feature-trigger-7">
+                <p class="feature-block-body">Inherent fibre elasticity without synthetic components. No elastane. No blend required.</p>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         SECTION 2 — THE PROBLEM
+    ══════════════════════════════════════════ -->
+    <section id="problem" aria-labelledby="problem-headline" class="grain-texture">
+      <div class="reveal">
+        <div class="geo-rule reveal-child" aria-hidden="true"></div>
+        <h2 class="problem-headline reveal-child" id="problem-headline">Every Alternative Involves a Compromise.</h2>
+        <div class="problem-grid reveal-child">
+          <p class="problem-body">
+            Between fashion and performance, the usual way to ask more of a natural fibre has been to add a synthetic one. Wool with polyester. Natural fibres with elastane. Natural-fibre fabrics under synthetic coatings. Each addition solves one problem and leaves another: mixed-fibre recycling, synthetic microfibre release, or a chemical production burden.
+          </p>
+          <details class="problem-more" open>
+          <summary>Why this matters</summary>
+          <div class="data-cards">
+            <article class="data-card">
+              <span class="data-card-label">Microplastic Pathway</span>
+              <p class="data-card-statement">A natural-synthetic blend sheds synthetic microfibres every wash cycle. Recycling the input fibre does not change the shedding behaviour.</p>
+            </article>
+            <article class="data-card">
+              <span class="data-card-label">Blend Complexity</span>
+              <p class="data-card-statement">A bi-component natural-synthetic fabric cannot be recycled as a single clean stream. Fibre separation at scale remains an unresolved infrastructure problem.</p>
+            </article>
+            <article class="data-card">
+              <span class="data-card-label">Chemistry Burden</span>
+              <p class="data-card-statement">Chlorine-based anti-felt treatment leaves AOX in the wastewater, from both the chlorinating agent and the resin; the EU's best-available-techniques conclusions for textiles call for chlorine-free alternatives. Fluorinated water repellents persist in the environment. As regulatory scrutiny of "natural" claims tightens, that burden carries forward.</p>
+            </article>
+          </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         SECTION 5 — PHILOSOPHY BRIDGE
+    ══════════════════════════════════════════ -->
+    <section class="philosophy-section reveal" aria-label="Philosophy">
+      <p class="philosophy-sub reveal-child">This is not invention.</p>
+      <h2 class="philosophy-main">It is recognition.</h2>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         SECTION 6 — TRANSITION BAND
+    ══════════════════════════════════════════ -->
+    <div id="transition-band" aria-hidden="true" role="presentation">
+      <div class="transition-pivot">
+        <span class="transition-line transition-line--outgoing">Quiet Performance.</span>
+        <span class="transition-line transition-line--incoming">Unbroken Traceability.</span>
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════════════════
+         UNIFIED DATA STORY
+    ══════════════════════════════════════════ -->
+    <section id="data-story" aria-label="Data story: compliance, provenance and traceability">
+      <div class="ds-scroll-wrap">
+        <!-- LEFT: scrolling narrative -->
+        <div class="ds-narrative">
+          <!-- Segment 1: Compliance -->
+          <div class="ds-segment" data-ds-visual="schematic">
+            <span class="ds-eyebrow">The fibre does the work. We keep the record.</span>
+            <h2 class="ds-headline">Most Material Data Is an Average. Ours Starts With the Batch.</h2>
+            <p class="ds-body">
+              Brands that report Scope 3 Category 1 emissions often work from industry-average factors when supplier-specific data is not available. An average cannot show what a particular farm, batch or process did.
+            </p>
+            <p class="ds-body">
+              MONO&bull;TERRA™ keeps a record for every batch. You receive test results measured on the fibre in your batch, and the route that batch took through each processor, structured for your own reporting.
+            </p>
+            <p class="ds-body">
+              The record comes with every batch you buy.
+            </p>
+            <table class="reg-table" aria-label="Regulatory compliance matrix">
+              <thead>
+                <tr>
+                  <th scope="col">Regulation</th>
+                  <th scope="col">What the Batch Record Holds</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>CSRD Scope 3 Cat. 1</td>
+                  <td>Batch identity, origin and processing route. Farm-level emissions data in development</td>
+                </tr>
+                <tr>
+                  <td>ESPR Ecodesign</td>
+                  <td>Composition, process chemistry and construction</td>
+                </tr>
+                <tr>
+                  <td>DPP (textile)</td>
+                  <td>Batch-level provenance and custody events</td>
+                </tr>
+                <tr>
+                  <td>EPR Eco-modulation</td>
+                  <td>Fibre composition</td>
+                </tr>
+              </tbody>
+            </table>
+            <p class="ds-note">The textile rules under ESPR, including the product passport, are still being written. The record is structured so that your team can map it to them once they are adopted.</p>
+          </div>
+          <!-- Segment 2: Structured Data -->
+          <div class="ds-segment" data-ds-visual="json">
+            <div class="ds-segment-rule" aria-hidden="true"></div>
+            <span class="ds-eyebrow">What Travels With Every Batch</span>
+            <h3 class="ds-headline">Structured Data. Every Batch.</h3>
+            <p class="ds-body">Each Merino-Walk batch record is being structured on EPCIS 2.0, so that it can be imported into a brand's PLM, reporting or passport systems.</p>
+            <p class="ds-body">The record captures provenance, fibre specification, certification status, and chain-of-custody events from farm gate to finished material handoff.</p>
+          </div>
+          <!-- Segment 3: Grower Partner 001 -->
+          <div class="ds-segment" data-ds-visual="dpp">
+            <div class="ds-segment-rule" aria-hidden="true"></div>
+            <span class="ds-eyebrow">Where the Primary Data Originates</span>
+            <h3 class="ds-headline" id="provenance">Grower Partner 001.</h3>
+            <p class="ds-body">
+              The record starts here. All 2026 fibre comes from one estate, Grower Partner 001, selected against the MONO&bull;TERRA Protocol&trade; for animal welfare, land stewardship and data transparency.
+            </p>
+            <p class="ds-body">
+              Mulesing is a hard exclusion. No exceptions. Non-mulesed status is declared on each lot's test certificate.
+            </p>
+            <p class="ds-body">
+              Certificates held by the grower or a processor appear in the batch record as that party's own documents, for you to check.
+            </p>
+            <p class="ds-body">
+              Each lot is independently tested by AWTA before it is spun. The farm's environmental record is being built with the grower, from their own operating data.
+            </p>
+          </div>
+        </div>
+        <!-- RIGHT: sticky visual panel -->
+        <div class="ds-visual-panel">
+          <div class="ds-steps" aria-hidden="true">
+            <span class="ds-step ds-step--active" data-ds-step="schematic">01 PROOF</span>
+            <span class="ds-step" data-ds-step="json">02 RECORD</span>
+            <span class="ds-step" data-ds-step="dpp">03 PASSPORT</span>
+          </div>
+          <!-- Slide 1: Schematic -->
+          <div class="ds-visual-slide ds-active" data-ds-slide="schematic">
+            <div class="svg-lazy-container" data-lazy-svg>
+            <svg viewBox="0 0 500 580" xmlns="http://www.w3.org/2000/svg" class="mt-schematic-svg" preserveAspectRatio="xMidYMid meet" aria-label="Diagram showing physical batch linked to digital record">
+              <style>
+                .mt-svg-mono { font-family: var(--font-mono); font-size: 12px; fill: #6B6B6B; letter-spacing: 0.05em; }
+                .mt-svg-sans { font-family: var(--font-sans); font-weight: 700; font-size: 14px; fill: #1A1A1A; text-transform: uppercase; }
+                .mt-svg-tiny { font-family: var(--font-mono); font-size: 11px; fill: #1A1A1A; }
+                .mt-svg-line { stroke: #1A1A1A; stroke-width: 2; fill: none; stroke-dasharray: 4; }
+                .mt-svg-fill { fill: #FAFAF8; stroke: #1A1A1A; stroke-width: 1.5; }
+                .mt-svg-accent { fill: #D4C9B9; }
+                .mt-svg-bar  { fill: #1A1A1A; opacity: 0.2; }
+                .mt-svg-zone { fill: #F4F4F2; stroke: none; }
+                .mt-svg-zone-label { font-family: var(--font-mono); font-size: 10px; fill: #999; letter-spacing: 0.1em; text-transform: uppercase; }
+                .mt-arrow-path { stroke: #1A1A1A; stroke-width: 1.5; fill: none; marker-end: url(#arrowhead2); }
+              </style>
+              <defs>
+                <marker id="arrowhead2" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+                  <polygon points="0 0, 10 3.5, 0 7" fill="#1A1A1A" />
+                </marker>
+                <g id="squatCone"><rect x="-6" y="-35" width="12" height="10" class="mt-svg-accent" /><path d="M-22,30 L-18,-25 L18,-25 L22,30 Q0,36 -22,30 Z" class="mt-svg-fill" /><path d="M-12,20 L12,28 M-14,5 L14,12 M-12,-10 L12,-2" stroke="#1A1A1A" stroke-width="0.5" opacity="0.15" /></g>
+                <g id="dataRecord"><rect x="0" y="0" width="90" height="80" class="mt-svg-fill" rx="2" /><rect x="12" y="15" width="30" height="4" fill="#1A1A1A" /><rect x="12" y="30" width="50" height="2" class="mt-svg-bar" /><rect x="12" y="40" width="60" height="2" class="mt-svg-bar" /><rect x="12" y="50" width="30" height="2" class="mt-svg-bar" /><rect x="12" y="60" width="55" height="2" class="mt-svg-bar" /><rect x="0" y="0" width="5" height="80" fill="#1A1A1A" rx="1" /></g>
+                <g id="factoryIcon"><path d="M0,40 L0,15 L15,0 L30,15 L45,0 L60,15 L60,40 Z" class="mt-svg-fill" /><rect x="10" y="25" width="10" height="15" class="mt-svg-fill" /><rect x="40" y="25" width="10" height="15" class="mt-svg-fill" /></g>
+                <g id="dbIcon"><path d="M0,10 A30,8 0 0,1 60,10 L60,50 A30,8 0 0,1 0,50 Z" class="mt-svg-fill" /><ellipse cx="30" cy="10" rx="30" ry="8" class="mt-svg-fill" /><path d="M0,30 A30,8 0 0,0 60,30" stroke="#1A1A1A" stroke-width="1.5" fill="none" /></g>
+                <g id="tagIcon"><path d="M0,0 L60,0 L60,90 L0,90 Z" class="mt-svg-fill" /><circle cx="30" cy="10" r="4" stroke="#1A1A1A" stroke-width="1.5" fill="#FAFAF8" /><path d="M30,6 C30,-15 30,-15 30,-20" stroke="#1A1A1A" stroke-width="1" fill="none" /><rect x="15" y="25" width="30" height="30" fill="#1A1A1A" opacity="0.9" /><line x1="12" y1="65" x2="48" y2="65" stroke="#1A1A1A" stroke-width="1" /><line x1="12" y1="70" x2="40" y2="70" stroke="#1A1A1A" stroke-width="1" /></g>
+              </defs>
+              <g transform="translate(100, 60)"><use href="#squatCone" x="-25" y="-12" opacity="0.5" /><use href="#squatCone" x="25" y="-12" opacity="0.5" /><use href="#squatCone" x="0" y="10" opacity="1" /></g>
+              <text x="100" y="130" text-anchor="middle" class="mt-svg-sans">PHYSICAL<tspan x="100" dy="16">BATCH</tspan></text>
+              <line x1="150" y1="70" x2="350" y2="70" class="mt-svg-line" />
+              <g transform="translate(250, 70)"><circle cx="0" cy="0" r="18" fill="#1A1A1A" /><g transform="translate(-12, -12) scale(1.5)"><path d="M6.354 5.5H4a3 3 0 0 0 0 6h3a3 3 0 0 0 2.83-4H9q-.13 0-.25.031A2 2 0 0 1 7 10.5H4a2 2 0 1 1 0-4h1.535c.218-.376.495-.714.82-1z" fill="#FAFAF8"/><path d="M9 5.5a3 3 0 0 0-2.83 4h1.098A2 2 0 0 1 9 6.5h3a2 2 0 1 1 0 4h-1.535a4 4 0 0 1-.82 1H12a3 3 0 1 0 0-6z" fill="#FAFAF8"/></g></g>
+              <text x="250" y="110" text-anchor="middle" class="mt-svg-mono" font-size="10">CONTRACTUALLY<tspan x="250" dy="12">INTERLINKED</tspan></text>
+              <g transform="translate(355, 30)"><use href="#dataRecord" /></g>
+              <text x="400" y="130" text-anchor="middle" class="mt-svg-sans">DIGITAL<tspan x="400" dy="16">RECORD</tspan></text>
+              <path d="M100,150 L100,210" class="mt-arrow-path" /><path d="M400,150 L400,210" class="mt-arrow-path" />
+              <rect x="20" y="195" width="460" height="140" class="mt-svg-zone" rx="4" />
+              <text x="470" y="210" text-anchor="end" class="mt-svg-zone-label">PARTNER BRAND OPERATIONS</text>
+              <g transform="translate(70, 230)"><use href="#factoryIcon" /></g>
+              <text x="100" y="300" text-anchor="middle" class="mt-svg-sans">BRAND<tspan x="100" dy="16">MANUFACTURING</tspan></text>
+              <g transform="translate(370, 230)"><use href="#dbIcon" /></g>
+              <text x="400" y="300" text-anchor="middle" class="mt-svg-sans">ERP / PLM<tspan x="400" dy="16">SYSTEMS</tspan></text>
+              <path d="M100,320 Q100,380 230,380" class="mt-arrow-path" /><path d="M400,320 Q400,380 270,380" class="mt-arrow-path" />
+              <g transform="translate(220, 390)"><use href="#tagIcon" /></g>
+              <text x="300" y="430" class="mt-svg-tiny">MADE WITH</text>
+              <text x="300" y="444" class="mt-svg-tiny" font-weight="bold">MONO•TERRA™</text>
+              <text x="300" y="458" class="mt-svg-tiny">FIBRE</text>
+              <text x="250" y="510" text-anchor="middle" class="mt-svg-sans">CONSUMER<tspan x="250" dy="16">PASSPORT (DPP)</tspan></text>
+            </svg>
+            </div>
+          </div>
+          <!-- Slide 2: JSON Window -->
+          <div class="ds-visual-slide" data-ds-slide="json">
+            <div class="mac-window" aria-label="Illustrative EPCIS 2.0 data structure">
+              <div class="mac-header" aria-hidden="true">
+                <div class="mac-dot mac-close"></div>
+                <div class="mac-dot mac-min"></div>
+                <div class="mac-dot mac-max"></div>
+                <span class="mac-title">mt-[batch-id].epcis.json</span>
+              </div>
+              <pre class="code-block"><code id="epcisCode"></code></pre>
+            </div>
+            <p class="code-note">Illustrative structure. Values shown are placeholders.</p>
+          </div>
+          <!-- Slide 3: DPP Garment Tag -->
+          <div class="ds-visual-slide" data-ds-slide="dpp">
+            <div class="ds-prov-visual svg-lazy-container" data-lazy-svg>
+              <svg viewBox="0 0 360 420" xmlns="http://www.w3.org/2000/svg" class="mt-schematic-svg" preserveAspectRatio="xMidYMid meet" aria-label="Garment tag with QR code linking to product passport" style="max-height:400px;">
+                <defs>
+                  <filter id="tagShadow"><feDropShadow dx="3" dy="6" stdDeviation="4" flood-opacity="0.3" /></filter>
+                  <linearGradient id="tagGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1A1A1A"/><stop offset="100%" stop-color="#111"/></linearGradient>
+                </defs>
+                <!-- Garment tag with perspective tilt -->
+                <g transform="translate(40, 10) skewY(-2)">
+                  <!-- Tag body -->
+                  <rect x="0" y="40" width="200" height="340" rx="4" fill="url(#tagGrad)" stroke="#333" stroke-width="1" filter="url(#tagShadow)" />
+                  <!-- Fold / hole -->
+                  <path d="M80,40 L80,15 Q100,0 120,15 L120,40" fill="none" stroke="#444" stroke-width="1" />
+                  <circle cx="100" cy="20" r="6" fill="none" stroke="#555" stroke-width="1" />
+                  <!-- Brand mark -->
+                  <text x="100" y="80" text-anchor="middle" class="dp-mono" font-size="8" fill="#666">MONO•TERRA™</text>
+                  <!-- QR code block (21×21 Version 1 grid, 5px modules) -->
+                  <rect x="42" y="97" width="116" height="116" rx="3" fill="#1A1A17" stroke="#444" stroke-width="0.5" />
+                  <g transform="translate(47, 102)" fill="#D4C9B9">
+                    <!-- Finder pattern: top-left 7×7 -->
+                    <rect x="0" y="0" width="35" height="5"/><rect x="0" y="5" width="5" height="5"/><rect x="30" y="5" width="5" height="5"/><rect x="0" y="10" width="5" height="5"/><rect x="10" y="10" width="15" height="5"/><rect x="30" y="10" width="5" height="5"/><rect x="0" y="15" width="5" height="5"/><rect x="10" y="15" width="15" height="5"/><rect x="30" y="15" width="5" height="5"/><rect x="0" y="20" width="5" height="5"/><rect x="10" y="20" width="15" height="5"/><rect x="30" y="20" width="5" height="5"/><rect x="0" y="25" width="5" height="5"/><rect x="30" y="25" width="5" height="5"/><rect x="0" y="30" width="35" height="5"/>
+                    <!-- Finder pattern: top-right 7×7 -->
+                    <rect x="70" y="0" width="35" height="5"/><rect x="70" y="5" width="5" height="5"/><rect x="100" y="5" width="5" height="5"/><rect x="70" y="10" width="5" height="5"/><rect x="80" y="10" width="15" height="5"/><rect x="100" y="10" width="5" height="5"/><rect x="70" y="15" width="5" height="5"/><rect x="80" y="15" width="15" height="5"/><rect x="100" y="15" width="5" height="5"/><rect x="70" y="20" width="5" height="5"/><rect x="80" y="20" width="15" height="5"/><rect x="100" y="20" width="5" height="5"/><rect x="70" y="25" width="5" height="5"/><rect x="100" y="25" width="5" height="5"/><rect x="70" y="30" width="35" height="5"/>
+                    <!-- Finder pattern: bottom-left 7×7 -->
+                    <rect x="0" y="70" width="35" height="5"/><rect x="0" y="75" width="5" height="5"/><rect x="30" y="75" width="5" height="5"/><rect x="0" y="80" width="5" height="5"/><rect x="10" y="80" width="15" height="5"/><rect x="30" y="80" width="5" height="5"/><rect x="0" y="85" width="5" height="5"/><rect x="10" y="85" width="15" height="5"/><rect x="30" y="85" width="5" height="5"/><rect x="0" y="90" width="5" height="5"/><rect x="10" y="90" width="15" height="5"/><rect x="30" y="90" width="5" height="5"/><rect x="0" y="95" width="5" height="5"/><rect x="30" y="95" width="5" height="5"/><rect x="0" y="100" width="35" height="5"/>
+                    <!-- Timing patterns -->
+                    <rect x="40" y="30" width="5" height="5"/><rect x="50" y="30" width="5" height="5"/><rect x="60" y="30" width="5" height="5"/><rect x="30" y="40" width="5" height="5"/><rect x="30" y="50" width="5" height="5"/><rect x="30" y="60" width="5" height="5"/>
+                    <!-- Data modules (pseudo-random fill) -->
+                    <rect x="40" y="0" width="5" height="5"/><rect x="50" y="5" width="5" height="5"/><rect x="60" y="0" width="5" height="5"/><rect x="45" y="10" width="5" height="5"/><rect x="55" y="15" width="5" height="5"/><rect x="40" y="20" width="5" height="5"/><rect x="60" y="25" width="5" height="5"/>
+                    <rect x="40" y="40" width="5" height="5"/><rect x="55" y="40" width="5" height="5"/><rect x="70" y="40" width="5" height="5"/><rect x="85" y="40" width="5" height="5"/><rect x="100" y="40" width="5" height="5"/>
+                    <rect x="45" y="45" width="5" height="5"/><rect x="60" y="45" width="5" height="5"/><rect x="75" y="45" width="5" height="5"/><rect x="95" y="45" width="5" height="5"/>
+                    <rect x="40" y="50" width="5" height="5"/><rect x="50" y="50" width="5" height="5"/><rect x="65" y="50" width="5" height="5"/><rect x="80" y="50" width="5" height="5"/><rect x="90" y="50" width="5" height="5"/>
+                    <rect x="45" y="55" width="5" height="5"/><rect x="55" y="55" width="5" height="5"/><rect x="70" y="55" width="5" height="5"/><rect x="85" y="55" width="5" height="5"/><rect x="100" y="55" width="5" height="5"/>
+                    <rect x="40" y="60" width="5" height="5"/><rect x="60" y="60" width="5" height="5"/><rect x="75" y="60" width="5" height="5"/><rect x="95" y="60" width="5" height="5"/>
+                    <rect x="50" y="65" width="5" height="5"/><rect x="65" y="65" width="5" height="5"/><rect x="80" y="65" width="5" height="5"/><rect x="90" y="65" width="5" height="5"/>
+                    <rect x="40" y="70" width="5" height="5"/><rect x="55" y="70" width="5" height="5"/><rect x="70" y="70" width="5" height="5"/><rect x="85" y="70" width="5" height="5"/><rect x="100" y="70" width="5" height="5"/>
+                    <rect x="45" y="75" width="5" height="5"/><rect x="60" y="75" width="5" height="5"/><rect x="75" y="75" width="5" height="5"/><rect x="95" y="75" width="5" height="5"/>
+                    <rect x="50" y="80" width="5" height="5"/><rect x="70" y="80" width="5" height="5"/><rect x="80" y="80" width="5" height="5"/><rect x="100" y="80" width="5" height="5"/>
+                    <rect x="40" y="85" width="5" height="5"/><rect x="55" y="85" width="5" height="5"/><rect x="65" y="85" width="5" height="5"/><rect x="85" y="85" width="5" height="5"/><rect x="95" y="85" width="5" height="5"/>
+                    <rect x="45" y="90" width="5" height="5"/><rect x="60" y="90" width="5" height="5"/><rect x="75" y="90" width="5" height="5"/><rect x="90" y="90" width="5" height="5"/>
+                    <rect x="50" y="95" width="5" height="5"/><rect x="70" y="95" width="5" height="5"/><rect x="80" y="95" width="5" height="5"/><rect x="100" y="95" width="5" height="5"/>
+                    <rect x="45" y="100" width="5" height="5"/><rect x="55" y="100" width="5" height="5"/><rect x="65" y="100" width="5" height="5"/><rect x="85" y="100" width="5" height="5"/><rect x="95" y="100" width="5" height="5"/>
+                  </g>
+                  <text x="100" y="228" text-anchor="middle" class="dp-mono" font-size="7" fill="#666">SCAN FOR PRODUCT PASSPORT</text>
+                  <!-- Data lines -->
+                  <line x1="30" y1="252" x2="170" y2="252" stroke="#333" stroke-width="0.5" />
+                  <text x="30" y="272" class="dp-mono" font-size="8" fill="#888">ORIGIN</text>
+                  <text x="30" y="288" class="dp-sans" font-size="11" fill="#D4C9B9">[ single-estate &middot; country ]</text>
+                  <line x1="30" y1="302" x2="170" y2="302" stroke="#333" stroke-width="0.5" />
+                  <text x="30" y="322" class="dp-mono" font-size="8" fill="#888">SPECIFICATION</text>
+                  <text x="30" y="338" class="dp-sans" font-size="11" fill="#D4C9B9">[ µm ] &middot; [ CF ] &middot; [ cert ]</text>
+                  <line x1="30" y1="352" x2="170" y2="352" stroke="#333" stroke-width="0.5" />
+                  <text x="100" y="372" text-anchor="middle" class="dp-mono" font-size="8" fill="#555">MT-[ BATCH-ID ]</text>
+                </g>
+                <!-- Scan indicator -->
+                <g transform="translate(260, 160)">
+                  <path d="M0,0 L40,20 L40,60 L0,80" fill="none" stroke="#D4C9B9" stroke-width="1" stroke-dasharray="4 4" opacity="0.4" />
+                  <text x="50" y="35" class="dp-mono" font-size="8" fill="#D4C9B9" opacity="0.6">NFC</text>
+                  <text x="50" y="50" class="dp-mono" font-size="8" fill="#D4C9B9" opacity="0.6">QR</text>
+                </g>
+              </svg>
+            </div>
+            <p class="ds-prov-caption">Illustrative. Field values are filled in per batch.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════
+         SECTION 10 — WORKING WITH US (FAQ)
+    ══════════════════════════════════════════ -->
+    <section id="execution" aria-labelledby="exec-headline">
+      <div class="reveal">
+        <h2 class="exec-headline reveal-child" id="exec-headline">Working With Us.</h2>
+        <div class="exec-list reveal-child">
+
+          <div class="exec-item" data-exec-accordion>
+            <h3 class="exec-heading">
+            <button class="exec-trigger" aria-expanded="false">
+              <span class="exec-num">// 01. INTEGRATION</span>
+              <span class="exec-q">Does this require new software?</span>
+              <svg class="exec-icon" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><line x1="7" y1="2" x2="7" y2="12" stroke="currentColor" stroke-width="1.2"/><line x1="2" y1="7" x2="12" y2="7" stroke="currentColor" stroke-width="1.2"/></svg>
+            </button>
+            </h3>
+            <div class="exec-panel">
+              <p class="exec-a">No. The batch record is being built as a standard file (JSON, structured on EPCIS 2.0) that your existing PLM or traceability system can read. It will be referenced on the commercial invoice, so the data and the goods stay together.</p>
+            </div>
+          </div>
+
+          <div class="exec-item" data-exec-accordion>
+            <h3 class="exec-heading">
+            <button class="exec-trigger" aria-expanded="false">
+              <span class="exec-num">// 02. VERIFICATION</span>
+              <span class="exec-q">Where does the data come from, and who checks it?</span>
+              <svg class="exec-icon" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><line x1="7" y1="2" x2="7" y2="12" stroke="currentColor" stroke-width="1.2"/><line x1="2" y1="7" x2="12" y2="7" stroke="currentColor" stroke-width="1.2"/></svg>
+            </button>
+            </h3>
+            <div class="exec-panel">
+              <p class="exec-a">Fibre data comes from independent AWTA testing of each wool lot before sale. Processing data comes from the documents of each processor that handles the batch. Fabric tests are commissioned from an independent test laboratory, and each result is reported with its method and accreditation status. Where a figure is modelled or measured in-house, the record says so.</p>
+            </div>
+          </div>
+
+          <div class="exec-item" data-exec-accordion>
+            <h3 class="exec-heading">
+            <button class="exec-trigger" aria-expanded="true">
+              <span class="exec-num">// 03. CERTIFICATION</span>
+              <span class="exec-q">Is Superfine Merino-Walk RWS-certified?</span>
+              <svg class="exec-icon" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><line x1="7" y1="2" x2="7" y2="12" stroke="currentColor" stroke-width="1.2"/><line x1="2" y1="7" x2="12" y2="7" stroke="currentColor" stroke-width="1.2"/></svg>
+            </button>
+            </h3>
+            <div class="exec-panel is-open">
+              <p class="exec-a">No, not today. If your brand requires RWS or Materials Matter Standard certification, tell us at the start: the chain was built with that in mind, and we are willing to apply. Either way, every batch comes with its own record: test results measured on its fibre, and the route it took through each processor.</p>
+            </div>
+          </div>
+
+          <div class="exec-item" data-exec-accordion>
+            <h3 class="exec-heading">
+            <button class="exec-trigger" aria-expanded="false">
+              <span class="exec-num">// 04. SCALE</span>
+              <span class="exec-q">How much can you supply?</span>
+              <svg class="exec-icon" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><line x1="7" y1="2" x2="7" y2="12" stroke="currentColor" stroke-width="1.2"/><line x1="2" y1="7" x2="12" y2="7" stroke="currentColor" stroke-width="1.2"/></svg>
+            </button>
+            </h3>
+            <div class="exec-panel">
+              <p class="exec-a">Today, pilot quantities. All 2026 fibre comes from one estate, Grower Partner 001, and Merino-Walk is in its prototype round. We would rather quote a small confirmed volume than a large projected one. Tell us what you need and when, and we will say plainly whether we can meet it.</p>
+            </div>
+          </div>
+
+          <div class="exec-item" data-exec-accordion>
+            <h3 class="exec-heading">
+            <button class="exec-trigger" aria-expanded="false">
+              <span class="exec-num">// 05. DEVELOPMENT</span>
+              <span class="exec-q">Can we develop a material with you?</span>
+              <svg class="exec-icon" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><line x1="7" y1="2" x2="7" y2="12" stroke="currentColor" stroke-width="1.2"/><line x1="2" y1="7" x2="12" y2="7" stroke="currentColor" stroke-width="1.2"/></svg>
+            </button>
+            </h3>
+            <div class="exec-panel">
+              <p class="exec-a">Yes. Bring a brief: the garment, the handle you want, the conditions it must meet. We develop in natural fibres, finish mechanically, and test each sample round before the next begins. We take on few projects at a time.</p>
+            </div>
+          </div>
+
+          <div class="exec-item" data-exec-accordion>
+            <h3 class="exec-heading">
+            <button class="exec-trigger" aria-expanded="false">
+              <span class="exec-num">// 06. NEXT MATERIALS</span>
+              <span class="exec-q">What comes after Superfine Merino-Walk?</span>
+              <svg class="exec-icon" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><line x1="7" y1="2" x2="7" y2="12" stroke="currentColor" stroke-width="1.2"/><line x1="2" y1="7" x2="12" y2="7" stroke="currentColor" stroke-width="1.2"/></svg>
+            </button>
+            </h3>
+            <div class="exec-panel">
+              <p class="exec-a">Merino-Walk is the first, and the only material in test today. What follows will be made the same way and come with the same kind of record. If there is a natural fibre you want to work with, tell us.</p>
+            </div>
+          </div>
+
+          <div class="exec-item" data-exec-accordion>
+            <h3 class="exec-heading">
+            <button class="exec-trigger" aria-expanded="false">
+              <span class="exec-num">// 07. FORMATS</span>
+              <span class="exec-q">Can we buy the yarn and knit it ourselves?</span>
+              <svg class="exec-icon" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><line x1="7" y1="2" x2="7" y2="12" stroke="currentColor" stroke-width="1.2"/><line x1="2" y1="7" x2="12" y2="7" stroke="currentColor" stroke-width="1.2"/></svg>
+            </button>
+            </h3>
+            <div class="exec-panel">
+              <p class="exec-a">Yes, from the second production round. The yarn is spun for machine knitting. You can mill the knitted fabric in-house, or we can arrange the milling. The batch record covers the yarn up to dispatch. The cloth will also be available knitted and milled at full width.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         SECTION 11 — CTA
+    ══════════════════════════════════════════ -->
+    <section id="cta" aria-labelledby="cta-headline" class="grain-texture">
+      <div class="reveal">
+        <div class="geo-rule geo-rule--wide reveal-child" aria-hidden="true"></div>
+        <h2 class="cta-headline reveal-child" id="cta-headline">Request a Technical Briefing.</h2>
+        <p class="cta-subline reveal-child">
+          Get in touch to discuss Superfine Merino-Walk, the batch record, or a development brief of your own.
+        </p>
+        <p class="cta-note reveal-child">
+          Independent fabric testing is under way, with results due in the first quarter of 2027. They are shared in the briefing as they arrive.
+        </p>
+        <div class="reveal-child">
+          <!-- Opens a pre-filled draft in the visitor's own email client; no form, no data stored on the site -->
+          <a class="cta-btn" href="mailto:info@monoterra.eu?subject=Technical%20briefing%20request%20%E2%80%93%20%5BCompany%5D&body=Hello%20MONO%E2%80%A2TERRA%20team%2C%0D%0A%0D%0AI%20would%20like%20to%20request%20a%20technical%20briefing.%0D%0A%0D%0AName%3A%20%5B%20%5D%0D%0ACompany%3A%20%5B%20%5D%0D%0AFormat%20%28yarn%20%2F%20cloth%20%2F%20both%29%3A%20%5B%20%5D%0D%0AVolume%20and%20timing%20%28optional%29%3A%20%5B%20%5D%0D%0A%0D%0AKind%20regards%2C%0D%0A">
+            Request Technical Briefing
+          </a>
+          <p class="cta-alt">
+            Opens a draft in your email client. Prefer webmail? Write to
+            <a href="mailto:info@monoterra.eu">info@monoterra.eu</a>
+            <button type="button" class="cta-copy" data-copy="info@monoterra.eu" aria-label="Copy email address">Copy</button>
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer grain-texture">
+    <div class="cta-footer">
+      <p>MONOTERRA AB &middot; Stockholm County, Sweden</p>
+      <p class="disclaimer-text">MONO•TERRA™ (MONOTERRA AB) supplies B2B textile materials with primary data to support compliance modelling; we do not provide or guarantee consumer-facing marketing claims.</p>
+      <p class="legal-line">&copy; 2026 MONOTERRA AB &middot; Org. nr 559572-5259 &middot; Registered office: Sollentuna &middot; All rights reserved &middot; <a href="privacy.html">Privacy Policy</a></p>
+    </div>
+  </footer>
+
+  <!-- ══════════════════════════════════════════
+       BACK TO TOP
+  ══════════════════════════════════════════ -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">&#9652;</button>
+
+
+
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
